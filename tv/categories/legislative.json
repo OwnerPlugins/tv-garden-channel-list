@@ -28,20 +28,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "aMfHfOa13YZ4ZC",
-    "name": "ARTV",
-    "sources": {
-      "streams": [
-        "https://playout172.livextend.cloud/liveiframe/_definst_/liveartvabr/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "por"
-    ],
-    "country": "pt",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "1q3kaCpiJgYIgc",
     "name": "Assembleia SC: AO VIVO",
     "sources": {
@@ -747,8 +733,7 @@
     "name": "Hellenic Parliament TV",
     "sources": {
       "streams": [
-        "https://ert-ucdn.broadpeak-aas.com/bpk-tv/VOULITV/default/index.m3u8",
-        "https://streamer-cache.grnet.gr/parliament/parltv.sdp/master.m3u8"
+        "https://ert-ucdn.broadpeak-aas.com/bpk-tv/VOULITV/default/index.m3u8"
       ]
     },
     "languages": [
@@ -974,20 +959,6 @@
     "sources": {
       "streams": [
         "https://edge-f.swagit.com/live/miamibeachfl/live-1-a/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "us",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "J49I0cja3V1GVG",
-    "name": "Midpen Media Center Channel 29",
-    "sources": {
-      "streams": [
-        "https://5c2974786200d.streamlock.net/live-chan29/ngrp:ch29_all/playlist.m3u8"
       ]
     },
     "languages": [
@@ -1257,7 +1228,7 @@
     "name": "Rio TV Câmara",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/2TD4jZPcS7M"
+        "https://www.youtube-nocookie.com/embed/GuHbX17TqMA"
       ]
     },
     "languages": [
@@ -1272,6 +1243,7 @@
     "sources": {
       "streams": [
         "https://d2lk5u59tns74c.cloudfront.net/out/v1/fff8f20221d5456e8922e689d71dedc3/index.m3u8",
+        "https://fta.ektv.in/live/718/master.m3u8",
         "https://playhls.media.nic.in/hls/live/lstv/lstv.m3u8"
       ]
     },
@@ -1288,8 +1260,8 @@
     "sources": {
       "streams": [
         "https://d2lk5u59tns74c.cloudfront.net/out/v1/e4182054dce340da9e0ff38b6b3658a4/index.m3u8",
-        "https://playhls.media.nic.in/hls/live/rstv/rstv.m3u8",
-        "https://fta.ektv.in/live/298/master.m3u8"
+        "https://fta.ektv.in/live/298/master.m3u8",
+        "https://cdn.pishow.tv/ott/live/39/master.m3u8"
       ]
     },
     "languages": [
@@ -1325,6 +1297,20 @@
       "ita"
     ],
     "country": "it",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "QvfZ45T9wvpbFD",
+    "name": "SFGovTV",
+    "sources": {
+      "streams": [
+        "https://cdn3.wowza.com/5/ZFdxUW9BQWt2UWRL/sanfrancisco/G0051_048/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
     "isGeoBlocked": false
   },
   {
@@ -1404,7 +1390,7 @@
     "name": "TV Assembleia Minas Gerais",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/pcMI2MJT2Iw"
+        "https://www.youtube-nocookie.com/embed/PU_hX29lPHY"
       ]
     },
     "languages": [
@@ -1432,7 +1418,7 @@
     "name": "TV Câmara Porto Alegre",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/o2cK3EVM9zM"
+        "https://www.youtube-nocookie.com/embed/3HrDM1bxcFQ"
       ]
     },
     "languages": [

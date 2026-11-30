@@ -42,6 +42,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "2zR7LDBM0449Tp",
+    "name": "Alcarrizos TV",
+    "sources": {
+      "streams": [
+        "https://5790d294af2dc.streamlock.net/alcarrizostv/alcarrizostv/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "do",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "4sLHF1UGyiajJm",
     "name": "Alegre TV RD",
     "sources": {
@@ -406,20 +420,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "OrgQw5NnGfhd8H",
-    "name": "Chinola TV",
-    "sources": {
-      "streams": [
-        "https://tv.wracanal10.com:3300/live/chinolatvlive.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "do",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "rxy70O0pPPqhdW",
     "name": "Cibaena TV",
     "sources": {
@@ -602,20 +602,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "2NnOsTWyopqgUq",
-    "name": "Coral 39",
-    "sources": {
-      "streams": [
-        "https://hls.tvabierta.net/hls/039.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "do",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "eEBHI2P19xOhR6",
     "name": "Cotubanama TV",
     "sources": {
@@ -700,11 +686,11 @@
     "isGeoBlocked": true
   },
   {
-    "nanoid": "vjmoS8iIr20Ouk",
-    "name": "Ecos Canal 57",
+    "nanoid": "FOmh48Vhhwgsmx",
+    "name": "Ecovision",
     "sources": {
       "streams": [
-        "https://2-fss-2.streamhoster.com/pl_138/206532-6829872-1/playlist.m3u8"
+        "https://streaming.grupomediosdelnorte.com:19360/ecovision/ecovision.m3u8"
       ]
     },
     "languages": [
@@ -714,11 +700,11 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "FOmh48Vhhwgsmx",
-    "name": "Ecovision",
+    "nanoid": "13Kg8AyngtvWeB",
+    "name": "El Pituco TV",
     "sources": {
       "streams": [
-        "https://streaming.grupomediosdelnorte.com:19360/ecovision/ecovision.m3u8"
+        "https://imagenuniversaltv.net:3439/live/elpitucolive.m3u8"
       ]
     },
     "languages": [
@@ -929,6 +915,20 @@
     "sources": {
       "streams": [
         "https://cdn.streamingcpanel.com:3447/live/hainavisionlive.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "do",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "euP5TAj369gRQT",
+    "name": "Hato Del Yaque TV",
+    "sources": {
+      "streams": [
+        "https://streamunoapp.com:3739/live/hatodelyaquetvlive.m3u8"
       ]
     },
     "languages": [
@@ -1163,34 +1163,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "feriVkMpSCqTiS",
-    "name": "Luna TV Canal 53",
-    "sources": {
-      "streams": [
-        "https://tv.wracanal10.com:3671/live/lunatvcanal53live.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "do",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "fhq7eD47NWAp9D",
-    "name": "Luz Divina TV",
-    "sources": {
-      "streams": [
-        "https://tv.wracanal10.com:3776/live/luzdivinatvlive.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "do",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "xpVI5qvhacSMib",
     "name": "Maimon TV Canal 3",
     "sources": {
@@ -1276,11 +1248,39 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "Dh1GjkJ8Qo0h7C",
+    "name": "Marla Vision",
+    "sources": {
+      "streams": [
+        "https://soportedvb.click:3877/live/merlavisionlive.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "do",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "CH0OBldtzqtjEK",
     "name": "Mega Cine TV",
     "sources": {
       "streams": [
         "https://cnn.hostlagarto.com/megacinetv/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "do",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "e4kfijsQ6LLBlM",
+    "name": "MegaVision TV",
+    "sources": {
+      "streams": [
+        "https://server2grupocam.com/megavision/MV/playlist.m3u8"
       ]
     },
     "languages": [
@@ -1374,6 +1374,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "xtsjDTWQEDQzAF",
+    "name": "Naranja TV",
+    "sources": {
+      "streams": [
+        "https://cdn.streamingcpanel.com:3526/live/teleraiceslive.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "do",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "ZtlEGFCcA0ANO7",
     "name": "Navarrete Television",
     "sources": {
@@ -1407,6 +1421,20 @@
     "sources": {
       "streams": [
         "https://vs20.live.opencaster.com/bznudxxdtppv/index.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "do",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "d383e3NpcXjFRr",
+    "name": "Noticias 16",
+    "sources": {
+      "streams": [
+        "https://edge.essastream.com/noticias16/playlist.m3u8"
       ]
     },
     "languages": [
@@ -1599,11 +1627,11 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "IIBvk5wvjgjgdc",
-    "name": "RNN",
+    "nanoid": "zPD76CkKavs2v4",
+    "name": "Retro vision TV",
     "sources": {
       "streams": [
-        "https://2-fss-2.streamhoster.com/pl_138/206532-6829902-1/playlist.m3u8"
+        "https://5790d294af2dc.streamlock.net/retrovision/retrovision/playlist.m3u8"
       ]
     },
     "languages": [
@@ -1613,11 +1641,11 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "joIz85ZUQyPkFz",
-    "name": "RNN DOS",
+    "nanoid": "IIBvk5wvjgjgdc",
+    "name": "RNN",
     "sources": {
       "streams": [
-        "https://2-fss-2.streamhoster.com/pl_138/206532-6829912-1/playlist.m3u8"
+        "https://2-fss-2.streamhoster.com/pl_138/206532-6829902-1/playlist.m3u8"
       ]
     },
     "languages": [
@@ -1711,6 +1739,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "e4PO6mOz6agpjV",
+    "name": "Super Canal",
+    "sources": {
+      "streams": [
+        "https://cnn.hostlagarto.com/supercanalhd/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "do",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "H9rNHYq7t3US6d",
     "name": "Super Digital TV",
     "sources": {
@@ -1758,6 +1800,20 @@
     "sources": {
       "streams": [
         "https://ss2.tvrdomi.com:1936/eradiofonicas/eradiofonicas/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "do",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "pGhXjgUN3d9sL7",
+    "name": "Taino Live TV",
+    "sources": {
+      "streams": [
+        "https://tainolivetv.com/hls/taino2026.m3u8"
       ]
     },
     "languages": [
@@ -1935,20 +1991,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "iWFa807cOuzw0Z",
-    "name": "Telefuturo",
-    "sources": {
-      "streams": [
-        "https://hls.tvabierta.net/hls/023.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "do",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "KHvPrvdiH4PJdL",
     "name": "Telemax",
     "sources": {
@@ -2075,20 +2117,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "Rq6AkjwJCWvOOq",
-    "name": "Telever",
-    "sources": {
-      "streams": [
-        "https://soportedvb.click:3413/live/televerlive.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "do",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "lDzPoC5aKtmVl6",
     "name": "Televida",
     "sources": {
@@ -2164,20 +2192,6 @@
     "sources": {
       "streams": [
         "https://sistemastr.tropicalmoonmedia.com/live/56BE17DB16EB76C9F2DDB8346F4DFA4E/30.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "do",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "8XOBVzSKL9fqRN",
-    "name": "Tora Canal 69",
-    "sources": {
-      "streams": [
-        "https://tv.wracanal10.com:3012/live/latoratvlive.m3u8"
       ]
     },
     "languages": [

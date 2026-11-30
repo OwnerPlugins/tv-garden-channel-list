@@ -4,7 +4,6 @@
     "name": "365 days TV",
     "sources": {
       "streams": [
-        "https://fs.uplink.kz/365_dney/mono.m3u8?token=onlinetv",
         "https://stream8.cinerama.uz/1242/tracks-v1a1/mono.m3u8"
       ]
     },
@@ -26,6 +25,34 @@
       "ara"
     ],
     "country": "ae",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "2dDtYKwPPHApXm",
+    "name": "AlternaTV",
+    "sources": {
+      "streams": [
+        "https://tv.alterna.ar/web/live.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "ar",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "NO93OnRttnQFAp",
+    "name": "Animal Planet",
+    "sources": {
+      "streams": [
+        "https://s7.merlive.am/animalplanet/index.m3u8"
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "ru",
     "isGeoBlocked": false
   },
   {
@@ -250,20 +277,6 @@
     ],
     "country": "us",
     "isGeoBlocked": true
-  },
-  {
-    "nanoid": "e5yFtaZLgEF4ai",
-    "name": "Curiosity NOW US",
-    "sources": {
-      "streams": [
-        "https://amg00170-amg00170c4-samsung-gb-4232.playouts.now.amagi.tv/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "us",
-    "isGeoBlocked": false
   },
   {
     "nanoid": "37KaLwlp7l7x5S",
@@ -494,7 +507,9 @@
         "https://amg01550-amg01550c6-samsung-in-4679.playouts.now.amagi.tv/playlist/amg01550-indiatvfast-indiatvakasamsung-samsungin/playlist.m3u8"
       ]
     },
-    "languages": [],
+    "languages": [
+      "hin"
+    ],
     "country": "in",
     "isGeoBlocked": true
   },
@@ -533,7 +548,7 @@
     "name": "Istoriya",
     "sources": {
       "streams": [
-        "https://fs.uplink.kz/istoriya/mono.m3u8?token=onlinetv"
+        "https://s7.merlive.am/History2/index.m3u8"
       ]
     },
     "languages": [
@@ -744,20 +759,6 @@
     "isGeoBlocked": true
   },
   {
-    "nanoid": "FmClQA6aIx4mGP",
-    "name": "National Geographic Wild",
-    "sources": {
-      "streams": [
-        "https://fs.uplink.kz/nat_geo_wild/mono.m3u8?token=onlinetv"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "AbcJxYxf3cyf3H",
     "name": "Nature Time",
     "sources": {
@@ -886,6 +887,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "mFFUoffryCMwcN",
+    "name": "Reelz",
+    "sources": {
+      "streams": [
+        "https://a-cdn.klowdtv.com/live2/reelz_720p/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "GW0gwGPjDJCVmB",
     "name": "Reelz Famous & Infamous",
     "sources": {
@@ -899,6 +914,20 @@
       "eng"
     ],
     "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "C9r0nQTewOjHW3",
+    "name": "RL PRO TV",
+    "sources": {
+      "streams": [
+        "https://stream.berosat.live:19360/rlpro-tv/rlpro-tv.m3u8"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "cd",
     "isGeoBlocked": false
   },
   {
@@ -963,6 +992,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "QsXCfOILBScZAN",
+    "name": "Tayny Galaktiki",
+    "sources": {
+      "streams": [
+        "https://s7.merlive.am/tainigalaktiki/index.m3u8"
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "ru",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "71Pdcutjm0Hj5T",
     "name": "The Explorers",
     "sources": {
@@ -988,6 +1031,20 @@
       "eng"
     ],
     "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "q0xMFXPI9xsar7",
+    "name": "Top Secret",
+    "sources": {
+      "streams": [
+        "https://s7.merlive.am/sovershennosekretno/index.m3u8"
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "ru",
     "isGeoBlocked": false
   },
   {
@@ -1075,39 +1132,10 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "pZthsgjcG9ZCMb",
-    "name": "viju Explore",
-    "sources": {
-      "streams": [
-        "https://fs.uplink.kz/viju_explore/mono.m3u8?token=onlinetv"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "8XdbeDHcvZuIPU",
-    "name": "viju History",
-    "sources": {
-      "streams": [
-        "https://fs.uplink.kz/viju_history/mono.m3u8?token=onlinetv"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "lHhrFobodop0gc",
     "name": "viju Nature",
     "sources": {
       "streams": [
-        "https://fs.uplink.kz/viju_nature/mono.m3u8?token=onlinetv",
         "https://stream8.cinerama.uz/1228/tracks-v1a1/mono.m3u8"
       ]
     },

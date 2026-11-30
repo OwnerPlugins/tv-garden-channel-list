@@ -445,7 +445,9 @@
         "https://aegis-cloudfront-1.tubi.video/ae3cd8ce-3c41-452b-92a0-78fdb3c5b855/playlist.m3u8"
       ]
     },
-    "languages": [],
+    "languages": [
+      "eng"
+    ],
     "country": "us",
     "isGeoBlocked": false
   },
@@ -499,7 +501,7 @@
     "name": "Farscape",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/YQyr9L1PeCQ"
+        "https://www.youtube-nocookie.com/embed/Nh_I-J2x3ow"
       ]
     },
     "languages": [
@@ -634,7 +636,8 @@
     "name": "Inside Crime UK",
     "sources": {
       "streams": [
-        "https://amg00841-aenetworksukane-insidecrime-samsunguk-o968i.amagi.tv/playlist/amg00841-aenetworksukane-insidecrime-samsunguk/playlist.m3u8"
+        "https://amg00841-aenetworksukane-insidecrime-samsunguk-o968i.amagi.tv/playlist/amg00841-aenetworksukane-insidecrime-samsunguk/playlist.m3u8",
+        "https://blaze-fast-inside-crime-ssai.simplestreamcdn.com/v1/master/774d979dd66704abea7c5b62cb34c6815fda0d35/blaze-fast-inside-crime-amagi/playlist.m3u8"
       ]
     },
     "languages": [
@@ -690,7 +693,7 @@
     "name": "Land Of The Lost",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/UCF0CV1XTYE"
+        "https://www.youtube-nocookie.com/embed/82w_e4QXrAk"
       ]
     },
     "languages": [
@@ -859,6 +862,34 @@
     "isGeoBlocked": true
   },
   {
+    "nanoid": "Yz6QJMfl4vE5w1",
+    "name": "NTV Series",
+    "sources": {
+      "streams": [
+        "https://s7.merlive.am/NTVSerial/index.m3u8"
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "ru",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "yM20acbzlpX0UI",
+    "name": "NTV-Hit",
+    "sources": {
+      "streams": [
+        "https://s7.merlive.am/ntvxit/index.m3u8"
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "ru",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "fvdk4Kaaoqz9LQ",
     "name": "ON Cine",
     "sources": {
@@ -1022,20 +1053,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "JfdQ8GXk8vD883",
-    "name": "Shout! Studios: Father Knows Best",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/1vs0tkRsJH0"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "us",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "AEW5rUSukyBObX",
     "name": "Smotrim 100% Lyubov",
     "sources": {
@@ -1099,7 +1116,21 @@
     "name": "Squirrel",
     "sources": {
       "streams": [
-        "https://cdn78-at.azotosolutions.com/cdnedge39/Canale1/master.m3u8"
+        "https://squirrel.cdn.plenitas.pro/squirrel-es/hls/master.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "yQz2doBLXa1RUy",
+    "name": "Squirrel 2",
+    "sources": {
+      "streams": [
+        "https://squirrel.cdn.plenitas.pro/squirreldos/hls/master.m3u8"
       ]
     },
     "languages": [
@@ -1258,7 +1289,7 @@
     "name": "TokuSHOUTsu: Kamen Rider Ryuki",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/RKUDIbCsUNQ"
+        "https://www.youtube-nocookie.com/embed/BqKMEWHGOCI"
       ]
     },
     "languages": [
@@ -1417,7 +1448,9 @@
         "https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883098"
       ]
     },
-    "languages": [],
+    "languages": [
+      "eng"
+    ],
     "country": "us",
     "isGeoBlocked": false
   },

@@ -961,7 +961,9 @@
         "https://ms10.mx-cd.net/tv/141-573565/Podium_Rotterdam.smil/playlist.m3u8"
       ]
     },
-    "languages": [],
+    "languages": [
+      "nld"
+    ],
     "country": "nl",
     "isGeoBlocked": false
   },
@@ -1111,20 +1113,6 @@
     "sources": {
       "streams": [
         "https://dcur8bjarl5c2.cloudfront.net/live/rijnmond/tv/index.m3u8"
-      ]
-    },
-    "languages": [
-      "nld"
-    ],
-    "country": "nl",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "Y3tRl2FeGVTyQz",
-    "name": "RTV SLOS",
-    "sources": {
-      "streams": [
-        "https://d3b6teev8t7bb2.cloudfront.net/nlpo/clr-nlpo/rtvslos/index.m3u8"
       ]
     },
     "languages": [
@@ -1380,7 +1368,9 @@
         "https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01415-waterbearnetwor-waterbear-samsungnl/playlist.m3u8"
       ]
     },
-    "languages": [],
+    "languages": [
+      "eng"
+    ],
     "country": "nl",
     "isGeoBlocked": false
   },
@@ -1406,7 +1396,9 @@
         "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00353-lionsgatestudio-wickedtunanl-samsungnl/playlist.m3u8"
       ]
     },
-    "languages": [],
+    "languages": [
+      "eng"
+    ],
     "country": "nl",
     "isGeoBlocked": false
   },
@@ -1422,35 +1414,6 @@
     },
     "languages": [
       "nld"
-    ],
-    "country": "nl",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "4N4Er0dTF4NsBL",
-    "name": "XITE Hits Netherlands",
-    "sources": {
-      "streams": [
-        "https://d726x48n2pd5h.cloudfront.net/XITE_Hits.m3u8"
-      ]
-    },
-    "languages": [
-      "eng",
-      "nld"
-    ],
-    "country": "nl",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "SEl1ifpNBzGggm",
-    "name": "XITE Reggae Vibes",
-    "sources": {
-      "streams": [
-        "https://dw2m7yrngfg8c.cloudfront.net/XITE_Reggae_Vibes.m3u8"
-      ]
-    },
-    "languages": [
-      "eng"
     ],
     "country": "nl",
     "isGeoBlocked": false

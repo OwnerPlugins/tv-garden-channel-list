@@ -14,20 +14,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "t2mBHms7Nuow3E",
-    "name": "Ark TV",
-    "sources": {
-      "streams": [
-        "https://stream.hydeinnovations.com/arktv-international/index.fmp4.m3u8"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "ug",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "BAl5rYC3FH50BY",
     "name": "BTV",
     "sources": {
@@ -99,6 +85,21 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "bj2tZeAWhp3tLj",
+    "name": "Glorious Times TV",
+    "sources": {
+      "streams": [
+        "https://gttv-cdn.cybercdn.live/GTTV/Live/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng",
+      "lug"
+    ],
+    "country": "ug",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "eDifINkplnvw0I",
     "name": "KRC TV",
     "sources": {
@@ -114,16 +115,46 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "5ICEyy7pM67OTL",
-    "name": "Tayari West TV",
+    "nanoid": "YQTXL5Id8EV9TX",
+    "name": "KTV",
     "sources": {
       "streams": [
-        "https://stream.hydeinnovations.com/tarari-west/index.m3u8"
+        "https://stream.kingdommediaug.com/ktv/video.m3u8"
       ]
     },
     "languages": [
-      "cgg",
+      "eng",
       "lug"
+    ],
+    "country": "ug",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "vtm9qgTdrRIlOl",
+    "name": "Spark TV",
+    "sources": {
+      "streams": [
+        "https://ams-2629.antmedia.cloud/LiveApp/streams/spark2026_adaptive.m3u8"
+      ]
+    },
+    "languages": [
+      "lug"
+    ],
+    "country": "ug",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "4yVEpOIahVnXFP",
+    "name": "Tooro TV",
+    "sources": {
+      "streams": [
+        "https://media.hydeinnovations.com/Tooro_TV-srt/index.m3u8"
+      ]
+    },
+    "languages": [
+      "eng",
+      "lug",
+      "ttj"
     ],
     "country": "ug",
     "isGeoBlocked": false

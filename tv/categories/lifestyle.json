@@ -91,7 +91,7 @@
     "sources": {
       "streams": [
         "https://mumt07.tangotv.in/zHjX9OFlAYUSHTV/index.m3u8",
-        "https://95eryw39dwn4-hls-live.wmncdn.net/Ayushu/271ddf829afeece44d8732757fba1a66.sdp/index.m3u8",
+        "https://cdn.pishow.tv/ott/live/221/master.m3u8",
         "https://d1msejlow1t3l4.cloudfront.net/fta/ayushtv/playlist.m3u8"
       ]
     },
@@ -201,20 +201,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "rPl77qAXLXht7K",
-    "name": "City Eden MedZdrav",
-    "sources": {
-      "streams": [
-        "https://cityeden.catcast.tv/content/47519/index.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "F36d923PmJXiTz",
     "name": "Class TV Moda",
     "sources": {
@@ -233,9 +219,9 @@
     "name": "CVR Health",
     "sources": {
       "streams": [
+        "https://mumbai-edge.smartplaytv.in/CVRHealth/index.m3u8",
         "https://mumt04.tangotv.in/m18aqlK4CVRHEALTH/index.m3u8",
-        "https://cdn.pishow.tv/ott/live/395/master.m3u8",
-        "https://mumbai-edge.smartplaytv.in/CVRHealth/index.m3u8"
+        "https://cdn.pishow.tv/ott/live/395/master.m3u8"
       ]
     },
     "languages": [
@@ -292,7 +278,6 @@
     "name": "Domashnie Zhivotnye",
     "sources": {
       "streams": [
-        "https://fs.uplink.kz/domashnie_zhivotnie/mono.m3u8?token=onlinetv",
         "https://stream8.cinerama.uz/1426/tracks-v1a1/mono.m3u8"
       ]
     },
@@ -307,7 +292,6 @@
     "name": "Domashniy",
     "sources": {
       "streams": [
-        "https://fs.uplink.kz/domashniy/mono.m3u8?token=onlinetv",
         "https://zabava-htlive.cdn.ngenix.net/hls/CH_DOMASHNIY/variant.m3u8"
       ]
     },
@@ -357,21 +341,6 @@
       "eng"
     ],
     "country": "nl",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "6p1OCBBU2WsES1",
-    "name": "FashionTV",
-    "sources": {
-      "streams": [
-        "https://mumt01.tangotv.in/O5aw8Zn3FASHIONTV/index.m3u8",
-        "https://samitaorigin.tangotv.in/FASHIONTV/SAMITAORIGIN/index.m3u8"
-      ]
-    },
-    "languages": [
-      "fra"
-    ],
-    "country": "in",
     "isGeoBlocked": false
   },
   {
@@ -452,7 +421,7 @@
     "name": "Friends of Felines Rescue Center",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/6Aq-E-6juTE"
+        "https://www.youtube-nocookie.com/embed/sA9GybHRtiE"
       ]
     },
     "languages": [
@@ -473,20 +442,6 @@
       "eng"
     ],
     "country": "us",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "OgCZtD8wAAsw56",
-    "name": "HANDICAP TV",
-    "sources": {
-      "streams": [
-        "https://srv.webtvmanager.fr:3697/stream/play.m3u8"
-      ]
-    },
-    "languages": [
-      "fra"
-    ],
-    "country": "fr",
     "isGeoBlocked": false
   },
   {
@@ -561,20 +516,6 @@
     ],
     "country": "nl",
     "isGeoBlocked": true
-  },
-  {
-    "nanoid": "TgLpqjb9zic5hc",
-    "name": "Kaloopy TV",
-    "sources": {
-      "streams": [
-        "https://streamingserver000.viewtv.cloud/VIEWTVNETWORK-KALOOPY/index.m3u8"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "us",
-    "isGeoBlocked": false
   },
   {
     "nanoid": "dKTtrFcAzjZPS1",
@@ -845,7 +786,9 @@
         "https://amg00441-amg00441c1-rakuten-us-6050.playouts.now.amagi.tv/playlist/amg00441-thedesignnetworkllcfast-thedesignnetwork-rakutenus/playlist.m3u8"
       ]
     },
-    "languages": [],
+    "languages": [
+      "eng"
+    ],
     "country": "pl",
     "isGeoBlocked": false
   },
@@ -880,6 +823,20 @@
     ],
     "country": "us",
     "isGeoBlocked": true
+  },
+  {
+    "nanoid": "AwDjgA33x0ytcV",
+    "name": "TLC",
+    "sources": {
+      "streams": [
+        "https://s7.merlive.am/tlc/index.m3u8"
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "ru",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "OfmMpkKE1FtNkl",

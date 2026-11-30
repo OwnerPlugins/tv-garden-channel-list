@@ -84,6 +84,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "H0fTRstAnfWOk3",
+    "name": "Avers",
+    "sources": {
+      "streams": [
+        "https://avers.pp.ua/hls/efir.m3u8"
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "c0P17Flme7SKg4",
     "name": "Channel 7 Ukraine",
     "sources": {
@@ -245,20 +259,6 @@
     "sources": {
       "streams": [
         "https://cdn3.wowza.com/1/WjduMm1tYnlwNXQx/M01NV3Uz/hls/live/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "ukr"
-    ],
-    "country": "ua",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "xbUgKyNJkUd9WG",
-    "name": "FilmUA Live",
-    "sources": {
-      "streams": [
-        "https://dash2.antik.sk/live/test_film_life_atktv/playlist.m3u8"
       ]
     },
     "languages": [
@@ -624,6 +624,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "JsbNdT4dnazx9Z",
+    "name": "Svarozhychy",
+    "sources": {
+      "streams": [
+        "https://svarozhichi.cdn-03.cosmonova.net.ua/mobile-app/main/svarozhichi/master.m3u8"
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "Pqrkg7U9owFXx2",
     "name": "Telekanal RAI",
     "sources": {
@@ -831,7 +845,7 @@
     "name": "Телеканал Рада",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/Ot4LfpCiBp8"
+        "https://www.youtube-nocookie.com/embed/ApdD9Z5m2g0"
       ]
     },
     "languages": [
@@ -860,6 +874,20 @@
     "sources": {
       "youtube": [
         "https://www.youtube-nocookie.com/embed/z68Kx0qRCiY"
+      ]
+    },
+    "languages": [
+      "ukr"
+    ],
+    "country": "ua",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "I6nxwpbCBqRLYc",
+    "name": "ЦЕНТР",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/jAQzociRJEg"
       ]
     },
     "languages": [

@@ -14,20 +14,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "s9X4YAShDqXlxy",
-    "name": "AZA TV HD",
-    "sources": {
-      "streams": [
-        "https://tv.webmedialive.com/azatvhn/live/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "hn",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "D3xI1Y5GazlQoS",
     "name": "Azteca Honduras",
     "sources": {
@@ -243,6 +229,7 @@
     "sources": {
       "streams": [
         "https://tv.webmedialive.com/jbn_live/enlace/playlist.m3u8",
+        "https://us-mia1-p-e-ml19.cdn.vcstrm.com/jbn_live/enlace/playlist.m3u8",
         "https://viewhn.com/jbn_live/enlace/playlist.m3u8"
       ]
     },

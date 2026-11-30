@@ -14,20 +14,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "aMfHfOa13YZ4ZC",
-    "name": "ARTV",
-    "sources": {
-      "streams": [
-        "https://playout172.livextend.cloud/liveiframe/_definst_/liveartvabr/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "por"
-    ],
-    "country": "pt",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "xoEKmYJhUCh2jH",
     "name": "Famatv",
     "sources": {
@@ -49,7 +35,9 @@
         "https://amg01074-fueltv-amg01074c1-stirr-us-4214.playouts.now.amagi.tv/playlist.m3u8"
       ]
     },
-    "languages": [],
+    "languages": [
+      "eng"
+    ],
     "country": "pt",
     "isGeoBlocked": false
   },
@@ -293,34 +281,6 @@
     "isGeoBlocked": true
   },
   {
-    "nanoid": "MegvelUFPkbBIn",
-    "name": "SIC Alta Definicao",
-    "sources": {
-      "streams": [
-        "https://production-fast-sic.content.okast.tv/fa2e8c4385712f9aa54bbe52b1bd9b6b/channels/d9070446-8448-455e-8075-773b1ba12562/fc831b20-f252-4e7d-8cc5-2d05f4d43c1c/media_.m3u8"
-      ]
-    },
-    "languages": [
-      "por"
-    ],
-    "country": "pt",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "YRjUd2eOFQrHrU",
-    "name": "SIC Replay",
-    "sources": {
-      "streams": [
-        "https://production-fast-sic.content.okast.tv/fa2e8c4385712f9a7dce4ff2dcebac2e/channels/d9070446-8448-455e-8075-773b1ba12562/d47eae0f-ad77-414a-9a1d-2a6628ba18c3/media_.m3u8"
-      ]
-    },
-    "languages": [
-      "por"
-    ],
-    "country": "pt",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "f1Qql9BKGeNMZz",
     "name": "TV Mana 1",
     "sources": {
@@ -452,6 +412,20 @@
     "sources": {
       "streams": [
         "https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/vmaistvi.m3u8"
+      ]
+    },
+    "languages": [
+      "por"
+    ],
+    "country": "pt",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "cN3NlbsB40rgyy",
+    "name": "Way TV",
+    "sources": {
+      "streams": [
+        "https://wayonecloud.b-cdn.net/waytv/waytv1/playlist.m3u8"
       ]
     },
     "languages": [

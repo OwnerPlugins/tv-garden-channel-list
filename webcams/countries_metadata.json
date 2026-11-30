@@ -11,7 +11,7 @@
     "capital": "Abu Dhabi",
     "timeZone": "Asia/Dubai",
     "hasChannels": true,
-    "channelCount": 5
+    "channelCount": 4
   },
   "AF": {
     "country": "Afghanistan",
@@ -68,7 +68,7 @@
     "capital": "Buenos Aires",
     "timeZone": "America/Argentina/Buenos_Aires",
     "hasChannels": true,
-    "channelCount": 13
+    "channelCount": 12
   },
   "AS": {
     "country": "American Samoa",
@@ -82,7 +82,7 @@
     "capital": "Vienna",
     "timeZone": "Europe/Vienna",
     "hasChannels": true,
-    "channelCount": 30
+    "channelCount": 29
   },
   "AU": {
     "country": "Australia",
@@ -207,8 +207,8 @@
     "country": "Bonaire",
     "capital": "Kralendijk",
     "timeZone": "America/Kralendijk",
-    "hasChannels": false,
-    "channelCount": 0
+    "hasChannels": true,
+    "channelCount": 1
   },
   "BR": {
     "country": "Brazil",
@@ -265,7 +265,7 @@
     "capital": "Ottawa",
     "timeZone": "America/Toronto",
     "hasChannels": true,
-    "channelCount": 104
+    "channelCount": 102
   },
   "CC": {
     "country": "Cocos (Keeling) Islands",
@@ -384,14 +384,14 @@
     "capital": "Prague",
     "timeZone": "Europe/Prague",
     "hasChannels": true,
-    "channelCount": 82
+    "channelCount": 80
   },
   "DE": {
     "country": "Germany",
     "capital": "Berlin",
     "timeZone": "Europe/Berlin",
     "hasChannels": true,
-    "channelCount": 71
+    "channelCount": 70
   },
   "DJ": {
     "country": "Djibouti",
@@ -517,19 +517,12 @@
     "capital": "Paris",
     "timeZone": "Europe/Paris",
     "hasChannels": true,
-    "channelCount": 52
+    "channelCount": 53
   },
   "GA": {
     "country": "Gabon",
     "capital": "Libreville",
     "timeZone": "Africa/Libreville",
-    "hasChannels": false,
-    "channelCount": 0
-  },
-  "GB": {
-    "country": "United Kingdom",
-    "capital": "London",
-    "timeZone": "Europe/London",
     "hasChannels": false,
     "channelCount": 0
   },
@@ -671,7 +664,7 @@
     "capital": "Zagreb",
     "timeZone": "Europe/Zagreb",
     "hasChannels": true,
-    "channelCount": 38
+    "channelCount": 35
   },
   "HT": {
     "country": "Haiti",
@@ -685,7 +678,7 @@
     "capital": "Budapest",
     "timeZone": "Europe/Budapest",
     "hasChannels": true,
-    "channelCount": 14
+    "channelCount": 15
   },
   "ID": {
     "country": "Indonesia",
@@ -706,7 +699,7 @@
     "capital": "Jerusalem",
     "timeZone": "Asia/Jerusalem",
     "hasChannels": true,
-    "channelCount": 17
+    "channelCount": 18
   },
   "IM": {
     "country": "Isle of Man",
@@ -748,14 +741,14 @@
     "capital": "Reykjavik",
     "timeZone": "Atlantic/Reykjavik",
     "hasChannels": true,
-    "channelCount": 16
+    "channelCount": 15
   },
   "IT": {
     "country": "Italy",
     "capital": "Rome",
     "timeZone": "Europe/Rome",
     "hasChannels": true,
-    "channelCount": 166
+    "channelCount": 167
   },
   "JM": {
     "country": "Jamaica",
@@ -832,7 +825,7 @@
     "capital": "Seoul",
     "timeZone": "Asia/Seoul",
     "hasChannels": true,
-    "channelCount": 22
+    "channelCount": 20
   },
   "KW": {
     "country": "Kuwait",
@@ -923,7 +916,7 @@
     "capital": "Riga",
     "timeZone": "Europe/Riga",
     "hasChannels": true,
-    "channelCount": 2
+    "channelCount": 3
   },
   "LY": {
     "country": "Libya",
@@ -1070,7 +1063,7 @@
     "capital": "Mexico City",
     "timeZone": "America/Mexico_City",
     "hasChannels": true,
-    "channelCount": 97
+    "channelCount": 101
   },
   "MY": {
     "country": "Malaysia",
@@ -1133,7 +1126,7 @@
     "capital": "Amsterdam",
     "timeZone": "Europe/Amsterdam",
     "hasChannels": true,
-    "channelCount": 144
+    "channelCount": 143
   },
   "NO": {
     "country": "Norway",
@@ -1188,8 +1181,8 @@
     "country": "Peru",
     "capital": "Lima",
     "timeZone": "America/Lima",
-    "hasChannels": false,
-    "channelCount": 0
+    "hasChannels": true,
+    "channelCount": 1
   },
   "PF": {
     "country": "French Polynesia",
@@ -1210,7 +1203,7 @@
     "capital": "Manila",
     "timeZone": "Asia/Manila",
     "hasChannels": true,
-    "channelCount": 52
+    "channelCount": 53
   },
   "PK": {
     "country": "Pakistan",
@@ -1259,7 +1252,7 @@
     "capital": "Lisbon",
     "timeZone": "Europe/Lisbon",
     "hasChannels": true,
-    "channelCount": 39
+    "channelCount": 42
   },
   "PW": {
     "country": "Palau",
@@ -1294,7 +1287,7 @@
     "capital": "Bucharest",
     "timeZone": "Europe/Bucharest",
     "hasChannels": true,
-    "channelCount": 18
+    "channelCount": 19
   },
   "RS": {
     "country": "Serbia",
@@ -1308,7 +1301,7 @@
     "capital": "Moscow",
     "timeZone": "Europe/Moscow",
     "hasChannels": true,
-    "channelCount": 20
+    "channelCount": 19
   },
   "RW": {
     "country": "Rwanda",
@@ -1357,7 +1350,7 @@
     "capital": "Singapore",
     "timeZone": "Asia/Singapore",
     "hasChannels": true,
-    "channelCount": 6
+    "channelCount": 7
   },
   "SH": {
     "country": "Saint Helena",
@@ -1562,7 +1555,7 @@
     "capital": "Taipei",
     "timeZone": "Asia/Taipei",
     "hasChannels": true,
-    "channelCount": 96
+    "channelCount": 95
   },
   "TZ": {
     "country": "Tanzania",
@@ -1590,14 +1583,14 @@
     "capital": "London",
     "timeZone": "Europe/London",
     "hasChannels": true,
-    "channelCount": 122
+    "channelCount": 119
   },
   "US": {
     "country": "United States",
     "capital": "Washington, D.C.",
     "timeZone": "America/New_York",
     "hasChannels": true,
-    "channelCount": 1484
+    "channelCount": 1475
   },
   "UY": {
     "country": "Uruguay",
@@ -1653,7 +1646,7 @@
     "capital": "Hanoi",
     "timeZone": "Asia/Ho_Chi_Minh",
     "hasChannels": true,
-    "channelCount": 14
+    "channelCount": 11
   },
   "VU": {
     "country": "Vanuatu",

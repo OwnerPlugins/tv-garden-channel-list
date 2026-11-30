@@ -197,6 +197,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "sfu9EhmwBmV8Ny",
+    "name": "Bihor TV",
+    "sources": {
+      "streams": [
+        "https://bihor-tv.ro/hls/bihortv.m3u8"
+      ]
+    },
+    "languages": [
+      "ron"
+    ],
+    "country": "ro",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "TZNdjDVfVrlQUD",
     "name": "Bollywood Classic Romania",
     "sources": {
@@ -296,20 +310,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "KgrYaFrigx2SNG",
-    "name": "Digi 4K",
-    "sources": {
-      "streams": [
-        "https://vip-acasatv.online:25463/lrZuGxAuP3/6782859900/5928.m3u8"
-      ]
-    },
-    "languages": [
-      "ron"
-    ],
-    "country": "ro",
-    "isGeoBlocked": true
-  },
-  {
     "nanoid": "rpSBQXW9F7j6Ri",
     "name": "Dotto TV",
     "sources": {
@@ -368,21 +368,6 @@
     ],
     "country": "ro",
     "isGeoBlocked": false
-  },
-  {
-    "nanoid": "fbVO6AiSo6hpNV",
-    "name": "Eurosport 4K Romania",
-    "sources": {
-      "streams": [
-        "https://vip-acasatv.online:25463/lrZuGxAuP3/6782859900/5449.m3u8"
-      ]
-    },
-    "languages": [
-      "eng",
-      "ron"
-    ],
-    "country": "ro",
-    "isGeoBlocked": true
   },
   {
     "nanoid": "Zuuz0ec4YwcYzF",
@@ -459,7 +444,7 @@
     "name": "Formula 1 AntenaPlay",
     "sources": {
       "streams": [
-        "https://stream1.antenaplay.ro/promo/formula-1-las-vegas-20-2211/chunklist.m3u8"
+        "https://stream1.antenaplay.ro/promo/formula-1-qatar-27-2911/chunklist.m3u8"
       ]
     },
     "languages": [
@@ -473,21 +458,7 @@
     "name": "Formula 2 AntenaPlay",
     "sources": {
       "streams": [
-        "https://stream1.antenaplay.ro/promo/formula-2-qatar/chunklist.m3u8"
-      ]
-    },
-    "languages": [
-      "ron"
-    ],
-    "country": "ro",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "c9lHBV63rH2gmu",
-    "name": "Formula Academy AntenaPlay",
-    "sources": {
-      "streams": [
-        "https://stream1.antenaplay.ro/promo/f1-academy-las-vegas-20-2211/chunklist.m3u8"
+        "https://stream1.antenaplay.ro/promo/formula-2-qatar-27-2911/chunklist.m3u8"
       ]
     },
     "languages": [
@@ -516,20 +487,6 @@
     "sources": {
       "streams": [
         "https://netstreaming.eu/hd1.m3u8"
-      ]
-    },
-    "languages": [
-      "ron"
-    ],
-    "country": "ro",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "4ghiPmfhBHh5Ly",
-    "name": "IasiTV Life",
-    "sources": {
-      "streams": [
-        "https://tv.streambox.ro/hls/itv/index.m3u8"
       ]
     },
     "languages": [
@@ -642,6 +599,21 @@
     "sources": {
       "streams": [
         "https://live.intermediatv.ro/ram/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "ron"
+    ],
+    "country": "ro",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "E9smyEh0BaQpif",
+    "name": "JOB TV",
+    "sources": {
+      "streams": [
+        "https://jobtvserver.eu/hls/stream.m3u8",
+        "https://jobtvserver.eu/hls/stream_src/index.m3u8"
       ]
     },
     "languages": [
@@ -875,11 +847,39 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "19bVQttgqOEZ2W",
+    "name": "NHL AntenaPlay",
+    "sources": {
+      "streams": [
+        "https://stream1.antenaplay.ro/promo/nhl-2911/chunklist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "ro",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "Xb6sSVxIqQCLnS",
     "name": "Nostalgia TV",
     "sources": {
       "streams": [
         "https://hls02ns.antenaplay.ro/hls/nostalgia-hd/index.m3u8"
+      ]
+    },
+    "languages": [
+      "ron"
+    ],
+    "country": "ro",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ZsTledk1vEeV9E",
+    "name": "Orizont TV",
+    "sources": {
+      "streams": [
+        "https://hls01ns.antenaplay.ro/hls/orizont-tv-sd/index.m3u8"
       ]
     },
     "languages": [
@@ -1016,20 +1016,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "pOHRct9Et3AyRM",
-    "name": "Rapsodia TV",
-    "sources": {
-      "streams": [
-        "https://hls02ns.antenaplay.ro/hls/rapsoida-tv-sd/index.m3u8"
-      ]
-    },
-    "languages": [
-      "ron"
-    ],
-    "country": "ro",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "ANI4hASUhHAk6D",
     "name": "Rock TV",
     "sources": {
@@ -1134,6 +1120,20 @@
     "sources": {
       "streams": [
         "https://hls02ns.antenaplay.ro/hls/taraf-tv-sd/index.m3u8"
+      ]
+    },
+    "languages": [
+      "ron"
+    ],
+    "country": "ro",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "o5xFTwZ5XqqWJt",
+    "name": "Tele7ABC HD",
+    "sources": {
+      "streams": [
+        "https://live.tele7abc.ro/hls/stream/index.m3u8"
       ]
     },
     "languages": [
@@ -1276,7 +1276,7 @@
     "name": "Tu Decizi",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/EghtvfsIUO4"
+        "https://www.youtube-nocookie.com/embed/tAua-y7HwmQ"
       ]
     },
     "languages": [
@@ -1458,7 +1458,8 @@
     "name": "TVR International",
     "sources": {
       "streams": [
-        "https://tvr-international.lg.mncdn.com/tvrinternational/smil:tvrinternational.smil/playlist.m3u8"
+        "https://tvr-international.lg.mncdn.com/tvrinternational/smil:tvrinternational.smil/playlist.m3u8",
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tvr_international/live.livx/playlist.m3u8"
       ]
     },
     "languages": [
@@ -1501,34 +1502,6 @@
     "sources": {
       "streams": [
         "https://tvr-timisoara.lg.mncdn.com/tvrtimisoara/smil:tvrtimisoara.smil/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "ron"
-    ],
-    "country": "ro",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "lCGm4msWtl1OQW",
-    "name": "UTV",
-    "sources": {
-      "streams": [
-        "https://vip-acasatv.online:25463/lrZuGxAuP3/6782859900/714.m3u8"
-      ]
-    },
-    "languages": [
-      "ron"
-    ],
-    "country": "ro",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "wmwjQ27aToc3v2",
-    "name": "Voyo Sport 1",
-    "sources": {
-      "streams": [
-        "https://vip-acasatv.online:25463/lrZuGxAuP3/6782859900/16677.m3u8"
       ]
     },
     "languages": [
