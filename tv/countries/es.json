@@ -87,6 +87,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "WIJGRCAI2VVlhv",
+    "name": "7TV Andalucia",
+    "sources": {
+      "streams": [
+        "https://especial7tv.gestec-video.com/hls/regional.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "JKKC8Wh4l5z0L3",
     "name": "7TV Cordoba",
     "sources": {
@@ -242,11 +256,53 @@
     "isGeoBlocked": true
   },
   {
+    "nanoid": "udHp0013pGVKCV",
+    "name": "Afortunadas TV",
+    "sources": {
+      "streams": [
+        "https://cloudvideo.servers10.com:8081/8108/index.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "FSOpVVmL5AHG2e",
+    "name": "Ahora TV",
+    "sources": {
+      "streams": [
+        "https://tv.mediacp.eu/hls/ahoratv/ahoratv.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "UPwxwqMsILNzE5",
     "name": "Alcarria TV",
     "sources": {
       "streams": [
         "https://cls.alcarria.tv/alcarriatv/livestream/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "y58vPKrCXif3W4",
+    "name": "Almeria 24h TV",
+    "sources": {
+      "streams": [
+        "https://broadcast1.radioponiente.org/almeria24h_aac/index.m3u8"
       ]
     },
     "languages": [
@@ -383,6 +439,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "nZxdZLBQ6KuYOb",
+    "name": "Cadena Elite",
+    "sources": {
+      "streams": [
+        "https://cloudvideo.servers10.com:8081/8004/index.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "SjHQwsq7IlkAid",
     "name": "Canal 3 TV Biar",
     "sources": {
@@ -392,6 +462,20 @@
     },
     "languages": [
       "cat"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "RfdxWb08E2rUnM",
+    "name": "Canal 4 Tenerife",
+    "sources": {
+      "streams": [
+        "https://videoserver.tmcreativos.com:19360/hkbpjryheu/hkbpjryheu.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
     ],
     "country": "es",
     "isGeoBlocked": false
@@ -454,6 +538,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "LtD5RiPuecwLxV",
+    "name": "Canal Coin TV",
+    "sources": {
+      "streams": [
+        "https://canalcoin.garjim.es/hls/directo.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "OW9bAVyqxJwlzp",
     "name": "Canal Diocesano",
     "sources": {
@@ -473,6 +571,20 @@
     "sources": {
       "streams": [
         "https://secure5.todostreaming.es/live/division-alm.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ssj6Y1xaMtH9BH",
+    "name": "Canal Extremadura",
+    "sources": {
+      "streams": [
+        "https://d2ymuyhevki1a1.cloudfront.net/wct-ddd2992e-86fc-4611-a491-7f392259e9ba/continuous/9be76611-d2cd-474d-bf19-ef702ba31b02/index.m3u8"
       ]
     },
     "languages": [
@@ -710,20 +822,6 @@
     "isGeoBlocked": true
   },
   {
-    "nanoid": "HMkADRVzF88Xlb",
-    "name": "CMM TV",
-    "sources": {
-      "streams": [
-        "https://cdnapisec.kaltura.com/p/2288691/sp/228869100/playManifest/entryId/1_gnz6ity9/protocol/https/format/applehttp/flavorIds/1_a9gxgxzy,1_v71ryg4b,1_vbfvtjw6,1_obo1bqsx,1_3shk3s5d/a.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "es",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "uP8JHhgeuz8jLi",
     "name": "Condavision",
     "sources": {
@@ -856,7 +954,7 @@
     "name": "El Futuro En tu Mano",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/mllUStLZ_bc"
+        "https://www.youtube-nocookie.com/embed/gZtc15Wd4nI"
       ]
     },
     "languages": [
@@ -919,6 +1017,20 @@
     },
     "languages": [
       "cat"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "vBQYI4XuRuNh2P",
+    "name": "Estepona Television",
+    "sources": {
+      "streams": [
+        "https://cloudvideo.servers10.com:8081/8022/index.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
     ],
     "country": "es",
     "isGeoBlocked": false
@@ -1074,6 +1186,20 @@
     },
     "languages": [
       "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "5zbSFJvaNy5J8A",
+    "name": "Goierri Irrati Telebista",
+    "sources": {
+      "streams": [
+        "https://streaming.gitb.eus/hls/z.m3u8"
+      ]
+    },
+    "languages": [
+      "eus"
     ],
     "country": "es",
     "isGeoBlocked": false
@@ -1253,20 +1379,6 @@
     "sources": {
       "streams": [
         "https://limited2.todostreaming.es/live/m95-livestream.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "es",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "mLqk6X9SKEkaE7",
-    "name": "Maestrat TV",
-    "sources": {
-      "streams": [
-        "https://stream.maestrat.tv/hls/stream.m3u8"
       ]
     },
     "languages": [
@@ -1698,6 +1810,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "pt5nUvn7BmOA8L",
+    "name": "Sal Television",
+    "sources": {
+      "streams": [
+        "https://nimble.tuyapro.es/saltv/tv/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "a0iZb4tYbH9r9K",
     "name": "Sol Musica",
     "sources": {
@@ -1858,6 +1984,21 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "1oh5FmsQbcK3tI",
+    "name": "Telemino",
+    "sources": {
+      "streams": [
+        "https://laregionlive.flumotion.cloud/laregionlive/smil:channel1.smil/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "glg",
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "mmHCqriRs6IHwz",
     "name": "Teleonuba",
     "sources": {
@@ -1916,7 +2057,7 @@
   },
   {
     "nanoid": "OegVU3F3pAwMNh",
-    "name": "Tenerife Plus TV Main",
+    "name": "Tenerife Plus TV",
     "sources": {
       "streams": [
         "https://k20.usastreams.com:8081/tenerifeplus/index.m3u8"
@@ -1972,11 +2113,39 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "JpdLc3sAhI1IUC",
+    "name": "Torrevision",
+    "sources": {
+      "streams": [
+        "https://cdnlivevlc.codev8.net/canaltorremolinoslive/smil:channel1.smil/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "tAsFFtQNNY2ssU",
     "name": "Trece",
     "sources": {
       "streams": [
         "https://play.cdn.enetres.net/091DB7AFBD77442B9BA2F141DCC182F5021/live.smil/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "es",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "TuiPLEkyzPeFgD",
+    "name": "Tuya La Janda Television",
+    "sources": {
+      "streams": [
+        "https://nimble.tuyapro.es/app/tv/playlist.m3u8"
       ]
     },
     "languages": [
@@ -2048,6 +2217,7 @@
     "name": "TVE Internacional America",
     "sources": {
       "streams": [
+        "https://cdnbarinas.tvzamora.com/tve/index.m3u8",
         "https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_ame_main_1080.m3u8",
         "https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_ame_main_576.m3u8"
       ]
@@ -2228,20 +2398,6 @@
     },
     "languages": [
       "spa"
-    ],
-    "country": "es",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "6lhNwfN4k1Lr3T",
-    "name": "Urola Telebista",
-    "sources": {
-      "streams": [
-        "https://5940924978228.streamlock.net/j_Directo2/mp4:j_Directo2/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "eus"
     ],
     "country": "es",
     "isGeoBlocked": false

@@ -284,6 +284,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "1AulKHnyapVKyS",
+    "name": "Televize Prerov",
+    "sources": {
+      "streams": [
+        "https://173.212.247.21/live/tvprerov.m3u8"
+      ]
+    },
+    "languages": [
+      "ces"
+    ],
+    "country": "cz",
+    "isGeoBlocked": true
+  },
+  {
     "nanoid": "fTApFWHNaUxcOH",
     "name": "TV Brno 1",
     "sources": {
@@ -331,20 +345,6 @@
     "sources": {
       "streams": [
         "https://dash.antik.sk/live/test_upnetwork/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "ces"
-    ],
-    "country": "cz",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "cWzKFLiigGaQzp",
-    "name": "UTV",
-    "sources": {
-      "streams": [
-        "https://vysilani.zaktv.cz/broadcast/hls/utv/index.m3u8"
       ]
     },
     "languages": [

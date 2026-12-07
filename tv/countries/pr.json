@@ -127,20 +127,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "7W5fz3owCOtino",
-    "name": "Nueva Vida FM",
-    "sources": {
-      "streams": [
-        "https://stream.nuevavidafm.net:3937/live/nuevavidalive.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "pr",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "fxoiDSXZnOUswM",
     "name": "Paraiso TV",
     "sources": {
@@ -174,6 +160,20 @@
     "sources": {
       "streams": [
         "https://panel2.videocontentstreaming.com/live/4fd37e086394ac7e11a87acbc55e8f91.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "pr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "LNGJVkOrgPhVTB",
+    "name": "Salvacion TV",
+    "sources": {
+      "streams": [
+        "https://stream.eleden.com/livesalvatv/ngrp:livesalvatv_all/playlist.m3u8"
       ]
     },
     "languages": [
@@ -220,20 +220,6 @@
     },
     "languages": [
       "eng",
-      "spa"
-    ],
-    "country": "pr",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "QYv70qSnNhaax1",
-    "name": "Triunfo 96.9 FM",
-    "sources": {
-      "streams": [
-        "https://59825a54e4454.streamlock.net:8443/william652/william652/playlist.m3u8"
-      ]
-    },
-    "languages": [
       "spa"
     ],
     "country": "pr",

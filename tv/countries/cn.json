@@ -70,20 +70,6 @@
     "isGeoBlocked": true
   },
   {
-    "nanoid": "qF4K7YKWjkSybG",
-    "name": "Bread TV",
-    "sources": {
-      "streams": [
-        "https://video.bread-tv.com:8091/hls-live24/online/index.m3u8"
-      ]
-    },
-    "languages": [
-      "cmn"
-    ],
-    "country": "cn",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "jPny5x45PjO9YA",
     "name": "CCTV-1",
     "sources": {
@@ -92,6 +78,21 @@
       ]
     },
     "languages": [
+      "zho"
+    ],
+    "country": "cn",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "sNGquSlhGVtZlj",
+    "name": "CCTV-4 America",
+    "sources": {
+      "streams": [
+        "https://cdnbarinas.tvzamora.com/cctv/index.m3u8"
+      ]
+    },
+    "languages": [
+      "eng",
       "zho"
     ],
     "country": "cn",
@@ -119,20 +120,6 @@
     "sources": {
       "youtube": [
         "https://www.youtube-nocookie.com/embed/fMbq8IaIDxk"
-      ]
-    },
-    "languages": [
-      "zho"
-    ],
-    "country": "cn",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "8qbHNd2Zc2MjWY",
-    "name": "CCTV-9",
-    "sources": {
-      "streams": [
-        "https://xykt-fix.github.io/Y77.m3u8"
       ]
     },
     "languages": [
@@ -225,7 +212,7 @@
     "name": "CGTN Europe",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/kjH4NDqYQxE"
+        "https://www.youtube-nocookie.com/embed/8aw1QnkbgRU"
       ]
     },
     "languages": [
@@ -289,8 +276,11 @@
     "sources": {
       "streams": [
         "https://amg01314-cgtn-amg01314c3-rakuten-uk-1318.playouts.now.amagi.tv/cgtn-es-rakuten/playlist.m3u8",
-        "https://dash4.antik.sk/live/test_cgtn_esp_tizen/playlist.m3u8",
-        "https://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd/playlist.m3u8"
+        "https://cdnbarinas.tvzamora.com/cgtn/index.m3u8",
+        "https://dash4.antik.sk/live/test_cgtn_esp_tizen/playlist.m3u8"
+      ],
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/c-r2jkvdRy4"
       ]
     },
     "languages": [
@@ -315,6 +305,21 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "be6ZS4x2szwsMw",
+    "name": "China en Vivo",
+    "sources": {
+      "streams": [
+        "https://fastlive.cctvplus.com/out/v1/e5288609a5e946c2882c797ef969b826/index.m3u8"
+      ]
+    },
+    "languages": [
+      "spa",
+      "zho"
+    ],
+    "country": "cn",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "OAc1RsWsrgVUky",
     "name": "China Travel",
     "sources": {
@@ -324,6 +329,36 @@
     },
     "languages": [
       "eng",
+      "zho"
+    ],
+    "country": "cn",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "pTyNc8E7UKOuse",
+    "name": "Chine Merveille",
+    "sources": {
+      "streams": [
+        "https://fastlive.cctvplus.com/out/v1/a0730029752d4af7b1e5cc03d4e9c361/index.m3u8"
+      ]
+    },
+    "languages": [
+      "fra",
+      "zho"
+    ],
+    "country": "cn",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Vz6EEN2EgmYxPX",
+    "name": "Close-Up China",
+    "sources": {
+      "streams": [
+        "https://fastlive.cctvplus.com/out/v1/8b4721e0e55f41c0b6dc1f62a79f4a2d/index.m3u8"
+      ]
+    },
+    "languages": [
+      "ara",
       "zho"
     ],
     "country": "cn",
@@ -516,6 +551,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "IV9oDGVXC1kS4J",
+    "name": "Qinghai TV",
+    "sources": {
+      "streams": [
+        "https://hls-qhmh.lanzhousobey.cn/qhmh/mhds.m3u8"
+      ]
+    },
+    "languages": [
+      "zho"
+    ],
+    "country": "cn",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "WLDhCoRPpsdvH2",
     "name": "Siping TV",
     "sources": {
@@ -610,6 +659,20 @@
     },
     "languages": [
       "bod"
+    ],
+    "country": "cn",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "VCjERtp53Uuuuk",
+    "name": "Yanbian Cinese Comprehensive Channel",
+    "sources": {
+      "streams": [
+        "https://srs.iybtv.cn/video/YBTV11/index.m3u8"
+      ]
+    },
+    "languages": [
+      "zho"
     ],
     "country": "cn",
     "isGeoBlocked": false

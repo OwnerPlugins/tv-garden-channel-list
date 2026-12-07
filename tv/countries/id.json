@@ -73,6 +73,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "YJjt1kMM9xV6J0",
+    "name": "Astro Blitar TV",
+    "sources": {
+      "streams": [
+        "https://5bf7b725107e5.streamlock.net/abtv/abtv/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "ind"
+    ],
+    "country": "id",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "KOhwshxakg9PIS",
     "name": "Banjar TV",
     "sources": {
@@ -141,6 +155,20 @@
     ],
     "country": "id",
     "isGeoBlocked": true
+  },
+  {
+    "nanoid": "u2sCANZ3ft5IKm",
+    "name": "Bungo TV",
+    "sources": {
+      "streams": [
+        "https://5bf7b725107e5.streamlock.net/bungotv/bungotv/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "ind"
+    ],
+    "country": "id",
+    "isGeoBlocked": false
   },
   {
     "nanoid": "csTsVz553duuxV",
@@ -218,20 +246,6 @@
     "sources": {
       "streams": [
         "https://dutatv.siar.us/dutatv/live/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "ind"
-    ],
-    "country": "id",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "Eg0R1qmDu85lEs",
-    "name": "Efarina TV",
-    "sources": {
-      "streams": [
-        "https://live.efarinatv.com/hls/bgtaufikganteng.m3u8"
       ]
     },
     "languages": [
@@ -381,15 +395,16 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "e5EXvO8ucfhlsQ",
-    "name": "Leo Si Penjaga Alam",
+    "nanoid": "0KL7HXYYAtsJlk",
+    "name": "Lingkar TV",
     "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/Goei2Jla1kI"
+      "streams": [
+        "https://lingkartv.my.id/hls/lingkartv.m3u8"
       ]
     },
     "languages": [
-      "ind"
+      "ind",
+      "jav"
     ],
     "country": "id",
     "isGeoBlocked": false
@@ -435,20 +450,6 @@
     ],
     "country": "id",
     "isGeoBlocked": true
-  },
-  {
-    "nanoid": "zrn3dK1AY8AcF8",
-    "name": "Marhaban TV",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/XKRpoSai9bc"
-      ]
-    },
-    "languages": [
-      "ind"
-    ],
-    "country": "id",
-    "isGeoBlocked": false
   },
   {
     "nanoid": "AixeZaoPbQBLhF",
@@ -567,20 +568,6 @@
     "isGeoBlocked": true
   },
   {
-    "nanoid": "WBUDfuwdrsRZbo",
-    "name": "PKTV",
-    "sources": {
-      "streams": [
-        "https://streaming.id18.tunnel.my.id/hls/stream.m3u8"
-      ]
-    },
-    "languages": [
-      "ind"
-    ],
-    "country": "id",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "ggkBalQqNc86oy",
     "name": "Puja TV Aceh",
     "sources": {
@@ -600,20 +587,6 @@
     "sources": {
       "streams": [
         "https://www.streaming.radartv.co.id/hls/test.m3u8"
-      ]
-    },
-    "languages": [
-      "ind"
-    ],
-    "country": "id",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "3v2UZx2WqrnRDM",
-    "name": "Radar Tasikmalaya TV",
-    "sources": {
-      "streams": [
-        "https://v2.siar.us/radartasikmalaya/live/playlist.m3u8"
       ]
     },
     "languages": [
@@ -663,6 +636,20 @@
     ],
     "country": "id",
     "isGeoBlocked": false
+  },
+  {
+    "nanoid": "FbrCzMwlpQjYEF",
+    "name": "Rodja TV",
+    "sources": {
+      "streams": [
+        "https://rodjatv.com/rodjatv/live.m3u8"
+      ]
+    },
+    "languages": [
+      "ind"
+    ],
+    "country": "id",
+    "isGeoBlocked": true
   },
   {
     "nanoid": "SM5dGWTEmeAMrT",
@@ -919,6 +906,20 @@
     },
     "languages": [
       "ind"
+    ],
+    "country": "id",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "x4lyf4pNwLJhfT",
+    "name": "The Indonesia Channel",
+    "sources": {
+      "streams": [
+        "https://restreamer.indonusa.id:8443/d5f4ad43-1b5a-4b0f-8bef-5b37224ed221.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
     ],
     "country": "id",
     "isGeoBlocked": false

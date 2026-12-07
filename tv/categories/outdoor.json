@@ -148,7 +148,7 @@
     "name": "DD Kisan",
     "sources": {
       "streams": [
-        "https://cdn.pishow.tv/ott/live/223/master.m3u8",
+        "https://cdn.pishow.tv/ott/live/9/master.m3u8",
         "https://d2lk5u59tns74c.cloudfront.net/out/v1/4f053f2c12a24641bf701fb7f2376750/index.m3u8",
         "https://mumbai-edge.smartplaytv.in/DDKisan/index.m3u8"
       ]
@@ -238,6 +238,9 @@
     "sources": {
       "streams": [
         "https://fms.premio.link/fishingtv/playlist.m3u8"
+      ],
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/xPdIcwlp694"
       ]
     },
     "languages": [
@@ -251,9 +254,9 @@
     "name": "Love Nature",
     "sources": {
       "streams": [
-        "https://aegis-cloudfront-1.tubi.video/6d6d0f24-8445-4b4c-bdf6-44f9e38beaa4/playlist.m3u8",
         "https://amg01515-amg01515c26-xumo-us-4765.playouts.now.amagi.tv/playlist.m3u8",
-        "https://mumbai-edge.smartplaytv.in/LoveNature/index.m3u8"
+        "https://mumbai-edge.smartplaytv.in/LoveNature/index.m3u8",
+        "https://bamus-klowdtv.amagi.tv/playlist.m3u8"
       ]
     },
     "languages": [
@@ -317,7 +320,6 @@
     "name": "Okhota i rybalka",
     "sources": {
       "streams": [
-        "https://s7.merlive.am/oxotairibalka/index.m3u8",
         "https://stream8.cinerama.uz/1038/tracks-v1a1/mono.m3u8"
       ]
     },
@@ -548,20 +550,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "jJzPjlZwq4ZxB5",
-    "name": "Rybalka i okhota",
-    "sources": {
-      "streams": [
-        "https://fs.uplink.kz/ohota_i_ribalka/index.m3u8?token=onlinetv2"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "0mEe54Ekw1mj61",
     "name": "Swamiji TV American",
     "sources": {
@@ -636,8 +624,8 @@
     "name": "Waypoint TV",
     "sources": {
       "streams": [
-        "https://aegis-cloudfront-1.tubi.video/5f3c2b46-3b02-48e8-8e7b-3ce1d89395ce/playlist.m3u8",
         "https://amg00381-waypointcommuni-waypointtv-vizious-v9qqa.amagi.tv/playlist/amg00381-waypointcommuni-waypointtv-vizious/playlist.m3u8",
+        "https://amg00381-waypointcommuni-waypointtv-xumo-syiru.amagi.tv/playlist.m3u8",
         "https://djb4ma5fajjay.cloudfront.net/Waypoint_TV.m3u8"
       ]
     },

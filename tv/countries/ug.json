@@ -1,10 +1,10 @@
 [
   {
-    "nanoid": "OzdPy3Brp6JZA9",
-    "name": "Alpha Digital",
+    "nanoid": "t2mBHms7Nuow3E",
+    "name": "Ark TV",
     "sources": {
       "streams": [
-        "https://streamfi-alphatvdgtl1.zettawiseroutes.com:8181/hls/stream.m3u8"
+        "https://stream.hydeinnovations.com/arktv-international/index.fmp4.m3u8"
       ]
     },
     "languages": [
@@ -56,6 +56,21 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "aEZCkCXctG9oEJ",
+    "name": "Doxa TV",
+    "sources": {
+      "streams": [
+        "https://streamfi-alphadgtl1.zettawiseroutes.com:8181/hls/stream_hd720.m3u8"
+      ]
+    },
+    "languages": [
+      "eng",
+      "lug"
+    ],
+    "country": "ug",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "S1KgpgFLSsbIi2",
     "name": "Dream TV",
     "sources": {
@@ -100,6 +115,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "2Dc3BhDqpSErYO",
+    "name": "KBS TV",
+    "sources": {
+      "streams": [
+        "https://kbstv.co.ug/live/abr/master.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "ug",
+    "isGeoBlocked": true
+  },
+  {
     "nanoid": "eDifINkplnvw0I",
     "name": "KRC TV",
     "sources": {
@@ -138,6 +167,21 @@
       ]
     },
     "languages": [
+      "lug"
+    ],
+    "country": "ug",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "5ICEyy7pM67OTL",
+    "name": "Tayari West TV",
+    "sources": {
+      "streams": [
+        "https://stream.hydeinnovations.com/tarari-west/index.m3u8"
+      ]
+    },
+    "languages": [
+      "cgg",
       "lug"
     ],
     "country": "ug",

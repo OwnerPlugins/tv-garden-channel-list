@@ -115,20 +115,6 @@
     "isGeoBlocked": true
   },
   {
-    "nanoid": "2iEMu7y7Pfmad9",
-    "name": "Al Hiwar TV",
-    "sources": {
-      "streams": [
-        "https://mn-nl.mncdn.com/alhiwar_live/smil:alhiwar.smil/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "ara"
-    ],
-    "country": "uk",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "BDVUYXaNXNi52q",
     "name": "Amazing World of Gumball",
     "sources": {
@@ -277,8 +263,8 @@
     "sources": {
       "streams": [
         "https://pb-iiczlgfysam0q.akamaized.net/v1/amcnetworks_bbcnews_1/samsungheadend_us/latest/main/hls/playlist.m3u8",
-        "https://dash2.antik.sk/live/test_bbc_world/playlist.m3u8",
-        "https://stream8.cinerama.uz/1251/tracks-v1a1/mono.m3u8"
+        "https://stream8.cinerama.uz/1251/tracks-v1a1/mono.m3u8",
+        "https://dash2.antik.sk/live/test_bbc_world/playlist.m3u8"
       ]
     },
     "languages": [
@@ -549,7 +535,7 @@
   },
   {
     "nanoid": "OeJiCXESX00gax",
-    "name": "Channel 4 UK",
+    "name": "Channel 4",
     "sources": {
       "streams": [
         "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/channel_4/live.livx/playlist.m3u8"
@@ -708,7 +694,7 @@
     "name": "Create & Craft TV Extra",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/4xqGxP9OJ9s"
+        "https://www.youtube-nocookie.com/embed/dq38RZmU7iE"
       ]
     },
     "languages": [
@@ -746,22 +732,8 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "Hs2eyjSSpBwbJV",
-    "name": "Curiosity Now",
-    "sources": {
-      "streams": [
-        "https://amg00170-curiositystream-amg00170c3-rakuten-us-2289.playouts.now.amagi.tv/playlist/amg00170-curiositystreamllcfast-curiositynowrow-rakutenus/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "uk",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "0rdsN692AZWVnA",
-    "name": "Deadly Women UK",
+    "name": "Deadly Women",
     "sources": {
       "streams": [
         "https://d1mgh147xpmgs8.cloudfront.net/DeadlyWomen_GB.m3u8"
@@ -935,8 +907,8 @@
     "name": "English Club TV",
     "sources": {
       "streams": [
-        "https://dash2.antik.sk/live/test_ectv_hd_1200/playlist.m3u8",
-        "https://stream8.cinerama.uz/1442/tracks-v1a1/mono.m3u8"
+        "https://stream8.cinerama.uz/1442/tracks-v1a1/mono.m3u8",
+        "https://dash2.antik.sk/live/test_ectv_hd_1200/playlist.m3u8"
       ]
     },
     "languages": [
@@ -974,36 +946,8 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "5XRuthBGUS2u1H",
-    "name": "Eurosport 1 UK",
-    "sources": {
-      "streams": [
-        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1_en/live.livx/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "uk",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "ZOr9nYpwGquRjo",
-    "name": "Eurosport 2 UK",
-    "sources": {
-      "streams": [
-        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2_en/live.livx/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "uk",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "o43oJ2WkvihUHr",
-    "name": "Eurovision Sport Europe",
+    "name": "Eurovision Sport",
     "sources": {
       "streams": [
         "https://amg26268-amg26268c34-amgplt0018.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg26268-amg26268c34-amgplt0018/playlist.m3u8"
@@ -1134,7 +1078,7 @@
   },
   {
     "nanoid": "QsnZdQrvWuaOtn",
-    "name": "Get.factual UK",
+    "name": "Get.factual",
     "sources": {
       "streams": [
         "https://d1nhni5l2n8hjt.cloudfront.net/gf.m3u8"
@@ -1148,7 +1092,7 @@
   },
   {
     "nanoid": "V1f6w7hVGBkZca",
-    "name": "Ghost Hunters UK",
+    "name": "Ghost Hunters",
     "sources": {
       "streams": [
         "https://amg00353-amg00353c18-vizio-us-2661.playouts.now.amagi.tv/playlist/amg00353-lionsgatetvfast-ghosthunters-vizious/playlist.m3u8",
@@ -1168,7 +1112,6 @@
     "sources": {
       "streams": [
         "https://cdn.pishow.tv/ott/live/1391/master.m3u8",
-        "https://fl-dvr.iptvcdn.tv/chid_1/playlist.m3u8",
         "https://d1msejlow1t3l4.cloudfront.net/211125/godtv/chunks.m3u8"
       ]
     },
@@ -1194,7 +1137,7 @@
   },
   {
     "nanoid": "aZ7OPQQXDiuZF3",
-    "name": "GREAT! movies UK",
+    "name": "GREAT! movies",
     "sources": {
       "streams": [
         "https://amg01753-narrativeuk-amg01753c3-lg-gb-1833.playouts.now.amagi.tv/playlist/amg01753-narrativeuk-greatmovies-lggb/playlist.m3u8",
@@ -1209,7 +1152,7 @@
   },
   {
     "nanoid": "fROG7Xv2Vlx2Vb",
-    "name": "GREAT! romance UK",
+    "name": "GREAT! romance",
     "sources": {
       "streams": [
         "https://amg01753-narrativeuk-amg01753c2-lg-gb-1832.playouts.now.amagi.tv/playlist/amg01753-narrativeuk-greatchristmas-lggb/playlist.m3u8",
@@ -1217,6 +1160,21 @@
       ]
     },
     "languages": [
+      "eng"
+    ],
+    "country": "uk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "8VTGeN5gQOkuFc",
+    "name": "Hala London",
+    "sources": {
+      "streams": [
+        "https://halalondon-live.ercdn.net/halalondon/halalondon.m3u8"
+      ]
+    },
+    "languages": [
+      "ara",
       "eng"
     ],
     "country": "uk",
@@ -1238,7 +1196,7 @@
   },
   {
     "nanoid": "X0zblbZ45u2Fyw",
-    "name": "Hell's Kitchen UK",
+    "name": "Hell's Kitchen",
     "sources": {
       "streams": [
         "https://amg00654-itv-amg00654c1-samsung-au-1072.playouts.now.amagi.tv/itv-hellskitchen-samsung/playlist.m3u8",
@@ -1368,6 +1326,34 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "Vet8OV4cWOOk7Z",
+    "name": "IBC Bakthi",
+    "sources": {
+      "streams": [
+        "https://ibc.massstream.net/IBC2/index.m3u8"
+      ]
+    },
+    "languages": [
+      "tam"
+    ],
+    "country": "uk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "KgPGrtRlf7Ua6o",
+    "name": "IBC Tamil",
+    "sources": {
+      "streams": [
+        "https://ibc.massstream.net/IBC/index.m3u8"
+      ]
+    },
+    "languages": [
+      "tam"
+    ],
+    "country": "uk",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "zArqxM7ctlhm8i",
     "name": "Ideal World",
     "sources": {
@@ -1383,7 +1369,7 @@
   },
   {
     "nanoid": "9IlfLSM7VoPFbk",
-    "name": "Inside Crime UK",
+    "name": "Inside Crime",
     "sources": {
       "streams": [
         "https://amg00841-aenetworksukane-insidecrime-samsunguk-o968i.amagi.tv/playlist/amg00841-aenetworksukane-insidecrime-samsunguk/playlist.m3u8",
@@ -1420,6 +1406,20 @@
     },
     "languages": [
       "eng"
+    ],
+    "country": "uk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "WNYH3Yw8Ugl7X8",
+    "name": "Iqra Bangla",
+    "sources": {
+      "streams": [
+        "https://tvsen3.aynaott.com/EuEy5mBW/index.m3u8"
+      ]
+    },
+    "languages": [
+      "ben"
     ],
     "country": "uk",
     "isGeoBlocked": false
@@ -1598,6 +1598,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "PX5qzbiZTbft2y",
+    "name": "Magnavision TV",
+    "sources": {
+      "streams": [
+        "https://manatv.akamaized.net/120723/smil:magnavision.smil/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "mal"
+    ],
+    "country": "uk",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "odmaKziT74hmSh",
     "name": "Masha & the Bear",
     "sources": {
@@ -1641,7 +1655,7 @@
   },
   {
     "nanoid": "tdRees8XYenS7X",
-    "name": "McLeod's Daughters UK",
+    "name": "McLeod's Daughters",
     "sources": {
       "streams": [
         "https://amg00627-amg00627c5-samsung-nz-2807.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mcleodsdaughters-samsungnz/playlist.m3u8"
@@ -1699,7 +1713,7 @@
   },
   {
     "nanoid": "lUe0NaFHoGcU2K",
-    "name": "Most Haunted UK",
+    "name": "Most Haunted",
     "sources": {
       "streams": [
         "https://amg00426-lds-amg00426c17-samsung-gb-10157.playouts.now.amagi.tv/playlist.m3u8"
@@ -1889,11 +1903,10 @@
   },
   {
     "nanoid": "MDjiS0YoXPCIql",
-    "name": "Mystery TV UK",
+    "name": "Mystery TV",
     "sources": {
       "streams": [
-        "https://amg00841-aenetworksukane-mysterytv-samsunguk-mggb7.amagi.tv/playlist/amg00841-aenetworksukane-mysterytv-samsunguk/playlist.m3u8",
-        "https://blaze-fast-mystery-tv-ssai.simplestreamcdn.com/v1/master/774d979dd66704abea7c5b62cb34c6815fda0d35/blaze-fast-mystery-tv-amagi/playlist.m3u8"
+        "https://amg00841-aenetworksukane-mysterytv-samsunguk-mggb7.amagi.tv/playlist/amg00841-aenetworksukane-mysterytv-samsunguk/playlist.m3u8"
       ]
     },
     "languages": [
@@ -1904,7 +1917,7 @@
   },
   {
     "nanoid": "5PiPqOJ9ee8Jq0",
-    "name": "Mythbusters UK",
+    "name": "Mythbusters",
     "sources": {
       "streams": [
         "https://amg00627-amg00627c14-rakuten-uk-4802.playouts.now.amagi.tv/index.m3u8",
@@ -2405,7 +2418,7 @@
     "name": "Shaun the Sheep Official",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/K47K4HP7NjA"
+        "https://www.youtube-nocookie.com/embed/GQEwfiHngzg"
       ]
     },
     "languages": [
@@ -2763,7 +2776,6 @@
     "name": "Top Gear",
     "sources": {
       "streams": [
-        "https://aegis-cloudfront-1.tubi.video/33ccaca5-a666-4b28-8578-55a9ab9f06d5/playlist.m3u8",
         "https://amg00793-amg00793c5-vizio-us-2666.playouts.now.amagi.tv/playlist/amg00793-bbcstudios-bbctopgear8minother-vizious/playlist.m3u8",
         "https://d1daq1khzqxpku.cloudfront.net/playlist.m3u8"
       ]
@@ -3157,7 +3169,7 @@
     "name": "WildBrain Kids",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/PNXhT9T-PNY"
+        "https://www.youtube-nocookie.com/embed/R8GiSWgB8Wg"
       ]
     },
     "languages": [
@@ -3186,6 +3198,7 @@
     "sources": {
       "streams": [
         "https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg00426-littledotstudio-wondernz-samsungnz/playlist.m3u8",
+        "https://lds-wonder-samsungau.amagi.tv/playlist.m3u8",
         "https://wonder-samsung-uk.amagi.tv/playlist.m3u8"
       ]
     },
@@ -3214,6 +3227,7 @@
     "name": "World War TV",
     "sources": {
       "streams": [
+        "https://aenetworks-worldwartv-rakuten.amagi.tv/playlist.m3u8",
         "https://amg00841-aenetworksukane-worldwartv-samsunguk-fiod1.amagi.tv/playlist/amg00841-aenetworksukane-worldwartv-samsunguk/playlist.m3u8"
       ]
     },

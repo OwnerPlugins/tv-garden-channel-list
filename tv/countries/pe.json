@@ -84,6 +84,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "4DBElJ7eVRBwAz",
+    "name": "Arpegio TV",
+    "sources": {
+      "streams": [
+        "https://vdo.oyotunserver.com/arpegio/video.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "pe",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "d4L8PBtWXj8rtD",
     "name": "AsiriTV",
     "sources": {
@@ -126,11 +140,40 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "NcbX3D5e7HA0Yx",
+    "name": "Cadena TV",
+    "sources": {
+      "streams": [
+        "https://tv.bitstreaming.net:3789/live/cdntvlive.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "pe",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "1Tx6FQUGbACDss",
     "name": "Canal 8 Catacaos",
     "sources": {
       "streams": [
         "https://live.obslivestream.com/canal8/index.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "pe",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "FzS0czimg1wdVt",
+    "name": "Canal 21 Huancayo",
+    "sources": {
+      "streams": [
+        "https://live-evg11.tv360.bitel.com.pe/bitel/tvwanka/playlist.m3u8",
+        "https://play.agenciastreaming.com:8081/tvwanka/tracks-v1/index.fmp4.m3u8"
       ]
     },
     "languages": [
@@ -379,7 +422,7 @@
   },
   {
     "nanoid": "oaDy4xElMy0ilo",
-    "name": "La Tremenda TV 6.2",
+    "name": "La Tremenda TV",
     "sources": {
       "streams": [
         "https://iptv.latremenda.pe/LaTremendaTv/tracks-v1a1/mono.m3u8"
@@ -454,20 +497,6 @@
     "sources": {
       "streams": [
         "https://chankillo.agenciastreaming.com/lidertv/index.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "pe",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "nlIWMt52mBQ3do",
-    "name": "Master TV",
-    "sources": {
-      "streams": [
-        "https://live.obslivestream.com/mastertv/index.m3u8"
       ]
     },
     "languages": [
@@ -594,20 +623,6 @@
     "sources": {
       "streams": [
         "https://7.innovatestream.pe:19360/nativatv/nativatv.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "pe",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "zJfNt7gPSar8fv",
-    "name": "NZK Television",
-    "sources": {
-      "streams": [
-        "https://eu1.servers10.com:8081/8258/index.m3u8"
       ]
     },
     "languages": [
@@ -803,8 +818,8 @@
     "name": "RSelvaTV",
     "sources": {
       "streams": [
-        "https://live-evg11.tv360.bitel.com.pe/bitel/selvaticaSRT/playlist.m3u8",
-        "https://live.obslivestream.com/selvatv/index.m3u8"
+        "https://live.obslivestream.com/selvatv/index.m3u8",
+        "https://live-evg11.tv360.bitel.com.pe/bitel/selvaticaSRT/playlist.m3u8"
       ]
     },
     "languages": [
@@ -842,6 +857,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "3qgnWAKQV0prTA",
+    "name": "Senal Peru TV",
+    "sources": {
+      "streams": [
+        "https://livestream.perucast.com/hls/stream.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "pe",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "Zh2LPdg7e5WVXA",
     "name": "Siscom TV",
     "sources": {
@@ -862,20 +891,6 @@
       "streams": [
         "https://live-evg11.tv360.bitel.com.pe/bitel/solartvSRT/playlist.m3u8",
         "https://7.innovatestream.pe:19360/corporacionperiodistica/corporacionperiodistica.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "pe",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "BsVGc0NetKyHUo",
-    "name": "SolTV",
-    "sources": {
-      "streams": [
-        "https://5790d294af2dc.streamlock.net/streamtv/streamtv/playlist.m3u8"
       ]
     },
     "languages": [
@@ -983,6 +998,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "IimzzIwURjFsYr",
+    "name": "Top TV",
+    "sources": {
+      "streams": [
+        "https://tvdatta.com:3084/live/toptvaguaytialive.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "pe",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "mdiVt9k5G6ApIq",
     "name": "Trivu",
     "sources": {
@@ -1032,20 +1061,6 @@
     "sources": {
       "streams": [
         "https://videoserver.tmcreativos.com:19360/tvcosmos/tvcosmos.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "pe",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "nXrcWfZsttDQtv",
-    "name": "TV MAR",
-    "sources": {
-      "streams": [
-        "https://live-evg11.tv360.bitel.com.pe/bitel/tvmarSRT/playlist.m3u8"
       ]
     },
     "languages": [
@@ -1113,6 +1128,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "XOM9Q1cGWigMXK",
+    "name": "TVLibertad",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/JfK4bcrK8zQ"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "pe",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "ghJvcjvVzHFJJM",
     "name": "TVUNO",
     "sources": {
@@ -1127,11 +1156,11 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "6huCeQGJavAeLu",
-    "name": "Ucayalina de Television",
+    "nanoid": "aYohLShFUh3sGK",
+    "name": "Unicentro TV",
     "sources": {
       "streams": [
-        "https://live-evg11.tv360.bitel.com.pe/bitel/utv/playlist.m3u8"
+        "https://live-evg11.tv360.bitel.com.pe/bitel/unicentroSRT/playlist.m3u8"
       ]
     },
     "languages": [
@@ -1141,11 +1170,11 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "HYnHHpCe4o5p06",
-    "name": "Universitaria TV",
+    "nanoid": "EfKZO2yd4jlLmt",
+    "name": "Unitel",
     "sources": {
       "streams": [
-        "https://live-evg11.tv360.bitel.com.pe/bitel/uraniotv/playlist.m3u8"
+        "https://play.agenciastreaming.com:8081/uniteltv/index.m3u8"
       ]
     },
     "languages": [
@@ -1160,20 +1189,6 @@
     "sources": {
       "streams": [
         "https://live.obslivestream.com/uraniotv/index.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "pe",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "WLhYrvwHEftFlA",
-    "name": "USIL TV",
-    "sources": {
-      "streams": [
-        "https://eu1.servers10.com:8081/8162/index.m3u8"
       ]
     },
     "languages": [
@@ -1244,21 +1259,6 @@
     "sources": {
       "streams": [
         "https://live-evg11.tv360.bitel.com.pe/bitel/wayratv/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "pe",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "C3wFgRMIBFHtTG",
-    "name": "Zeleve TV",
-    "sources": {
-      "streams": [
-        "https://live-evg11.tv360.bitel.com.pe/bitel/zeleve/playlist.m3u8",
-        "https://7.innovatestream.pe:19360/zelevetv/zelevetv.m3u8"
       ]
     },
     "languages": [

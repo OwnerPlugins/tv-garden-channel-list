@@ -14,6 +14,34 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "CYPaX2UVL5PBUV",
+    "name": "13 Humor",
+    "sources": {
+      "streams": [
+        "https://origin.dpsgo.com/ssai/event/cKWySXKgSK-SzlJmESkOWw/master.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "cl",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "HIz4LqdwVK46SH",
+    "name": "Adult Swim Dream Corp LLC",
+    "sources": {
+      "streams": [
+        "https://adultswim-vodlive.cdn.turner.com/live/DREAM-CORP-LLC/stream.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": true
+  },
+  {
     "nanoid": "C7SK0S2RgKNZGi",
     "name": "AFV",
     "sources": {
@@ -129,6 +157,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "AeoLjj7ANDoTy0",
+    "name": "Comedy Central Latin America",
+    "sources": {
+      "streams": [
+        "https://cdnbarinas.tvzamora.com/comedy_central/index.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "8j5W4jKa2q9Ms3",
     "name": "Comedy Dynamics",
     "sources": {
@@ -173,6 +215,21 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "iWW7Q8I8GfFeWz",
+    "name": "Distrito Comedia",
+    "sources": {
+      "streams": [
+        "https://cdnbarinas.tvzamora.com/distritocomedia/index.m3u8"
+      ]
+    },
+    "languages": [
+      "eng",
+      "spa"
+    ],
+    "country": "mx",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "7B5TL7KhdmamWP",
     "name": "El Chavo del 8",
     "sources": {
@@ -184,21 +241,6 @@
       "spa"
     ],
     "country": "mx",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "8MAPvkUywSl89p",
-    "name": "Gagsnetwork",
-    "sources": {
-      "streams": [
-        "https://s7.merlive.am/gagsnetwork/index.m3u8"
-      ]
-    },
-    "languages": [
-      "eng",
-      "rus"
-    ],
-    "country": "us",
     "isGeoBlocked": false
   },
   {
@@ -230,6 +272,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "Z06454IImpXkm3",
+    "name": "HBO Pop Latin America",
+    "sources": {
+      "streams": [
+        "https://cdnbarinas.tvzamora.com/hbopop/index.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "us",
+    "isGeoBlocked": true
+  },
+  {
     "nanoid": "yQMuoatPHbGi75",
     "name": "Jordan Comedy",
     "sources": {
@@ -258,11 +314,11 @@
     "isGeoBlocked": true
   },
   {
-    "nanoid": "JUh78ibwjZjSWp",
-    "name": "Kinokomedija",
+    "nanoid": "Gw5BJTz0LOIeHh",
+    "name": "KVN TV",
     "sources": {
       "streams": [
-        "https://s7.merlive.am/Kinokomedia/index.m3u8"
+        "https://fs.uplink.kz/kvn_tv/mono.m3u8?token=onlinetv"
       ]
     },
     "languages": [
@@ -272,18 +328,17 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "Gw5BJTz0LOIeHh",
-    "name": "KVN TV",
+    "nanoid": "BuvrzlOygGxrJ9",
+    "name": "Laff",
     "sources": {
       "streams": [
-        "https://s7.merlive.am/kvntv/index.m3u8",
-        "https://fs.uplink.kz/kvn_tv/mono.m3u8?token=onlinetv"
+        "https://tvsen3.aynaott.com/UC6a8nsf/index.m3u8"
       ]
     },
     "languages": [
-      "rus"
+      "eng"
     ],
-    "country": "ru",
+    "country": "us",
     "isGeoBlocked": false
   },
   {
@@ -372,6 +427,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "RMSylCl2JLBBMs",
+    "name": "Mystery Science Theater 3000: FOREVER-a-thon",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/Yz2Z6qnRU0o"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "446xsIHgo8ylMC",
     "name": "NBC Comedy Vault",
     "sources": {
@@ -417,7 +486,7 @@
   },
   {
     "nanoid": "qFOPNZj5esf6S3",
-    "name": "RiffTrax US",
+    "name": "RiffTrax",
     "sources": {
       "streams": [
         "https://wurlrifftrax.global.transmit.live/hls/68222b9cbe836edbe6f39e74/playlist.m3u8"
@@ -434,7 +503,7 @@
     "name": "Shout! Studios: MST3K",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/-y94hSOvpZI"
+        "https://www.youtube-nocookie.com/embed/2jf4y5ixowE"
       ]
     },
     "languages": [
@@ -505,7 +574,6 @@
     "name": "The Conners",
     "sources": {
       "streams": [
-        "https://aegis-cloudfront-1.tubi.video/e08080ff-3d87-4d9e-a156-91554fd2e39b/playlist.m3u8",
         "https://amg00353-amg00353c36-vizio-us-4756.playouts.now.amagi.tv/playlist.m3u8",
         "https://amg00353-amg00353c36-xumo-us-3803.playouts.now.amagi.tv/playlist.m3u8"
       ]
@@ -528,22 +596,6 @@
       "eng"
     ],
     "country": "us",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "3KIbg37PQUOdm7",
-    "name": "Viasat Kino Comedy",
-    "sources": {
-      "streams": [
-        "https://777905.live.tvstitch.com/playlist.m3u8?master=249&source=aHR0cDovLzE3Ni4xMjIuMTAzLjI0MTo3MDAwL2NoNDQvdHJhY2tzLXYxYTEvbW9uby5tM3U4P2xpdmU9MSZpcD0xNzguMTM2LjQyLjIyMCZpZD05NDg4NjUmc2VjcmV0PW4xdTd1aTA2JnNzbD0xJjIxeW89MCZlPTE3OTA1OTk4Mzcmc3Q9UzRPS1VZemNocmREQWhnSTJkTDJ5QQ=="
-      ]
-    },
-    "languages": [
-      "eng",
-      "lat",
-      "rus"
-    ],
-    "country": "ua",
     "isGeoBlocked": false
   }
 ]

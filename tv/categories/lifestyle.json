@@ -46,9 +46,9 @@
     "name": "Antiques Road Trip",
     "sources": {
       "streams": [
-        "https://aegis-cloudfront-1.tubi.video/b42ac280-5300-4db0-8a63-2ec2e52c5b5c/playlist.m3u8",
         "https://amg02333-pbs-amg02333c9-firetv-us-4249.playouts.now.amagi.tv/playlist.m3u8",
-        "https://d3v8uchko88gmi.cloudfront.net/PBSART_GB.m3u8"
+        "https://d3v8uchko88gmi.cloudfront.net/PBSART_GB.m3u8",
+        "https://amg02333-pbs-amg02333c1-samsung-au-1253.playouts.now.amagi.tv/PBSD-AntiquesRoadTripSF-samsung/playlist.m3u8"
       ]
     },
     "languages": [
@@ -91,8 +91,8 @@
     "sources": {
       "streams": [
         "https://mumt07.tangotv.in/zHjX9OFlAYUSHTV/index.m3u8",
-        "https://cdn.pishow.tv/ott/live/221/master.m3u8",
-        "https://d1msejlow1t3l4.cloudfront.net/fta/ayushtv/playlist.m3u8"
+        "https://95eryw39dwn4-hls-live.wmncdn.net/Ayushu/271ddf829afeece44d8732757fba1a66.sdp/index.m3u8",
+        "https://cdn.pishow.tv/ott/live/221/master.m3u8"
       ]
     },
     "languages": [
@@ -215,6 +215,34 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "Fom4DDGu8VmzCJ",
+    "name": "Code Fashion TV",
+    "sources": {
+      "streams": [
+        "https://cdn2.invivo.bg/Codefashion_5500/index.m3u8"
+      ]
+    },
+    "languages": [
+      "bul"
+    ],
+    "country": "bg",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "k1LyAwShA4pUGs",
+    "name": "Code Health TV",
+    "sources": {
+      "streams": [
+        "https://cdn2.invivo.bg/codehealth_test/index.m3u8"
+      ]
+    },
+    "languages": [
+      "bul"
+    ],
+    "country": "bg",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "WNVyhRAYooRBZY",
     "name": "CVR Health",
     "sources": {
@@ -306,7 +334,7 @@
     "name": "El Futuro En tu Mano",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/mllUStLZ_bc"
+        "https://www.youtube-nocookie.com/embed/gZtc15Wd4nI"
       ]
     },
     "languages": [
@@ -421,7 +449,7 @@
     "name": "Friends of Felines Rescue Center",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/sA9GybHRtiE"
+        "https://www.youtube-nocookie.com/embed/KY0gAuv8qgo"
       ]
     },
     "languages": [
@@ -442,6 +470,20 @@
       "eng"
     ],
     "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "OgCZtD8wAAsw56",
+    "name": "HANDICAP TV",
+    "sources": {
+      "streams": [
+        "https://srv.webtvmanager.fr:3697/stream/play.m3u8"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "fr",
     "isGeoBlocked": false
   },
   {
@@ -475,9 +517,10 @@
   },
   {
     "nanoid": "liBr1gRFDG2zfv",
-    "name": "HGTV Latin America Panregional",
+    "name": "HGTV Latin America",
     "sources": {
       "streams": [
+        "https://cdnbarinas.tvzamora.com/hgtv/index.m3u8",
         "https://streaming.onnethn.com/HGTV/index.m3u8"
       ]
     },
@@ -499,6 +542,20 @@
       "eng"
     ],
     "country": "uk",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "dIjGqhlif3Gtti",
+    "name": "HTVC Travel and Life",
+    "sources": {
+      "streams": [
+        "https://freem3u.xyz/api/live/play.m3u8?vid=133"
+      ]
+    },
+    "languages": [
+      "vie"
+    ],
+    "country": "vn",
     "isGeoBlocked": false
   },
   {
@@ -825,20 +882,6 @@
     "isGeoBlocked": true
   },
   {
-    "nanoid": "AwDjgA33x0ytcV",
-    "name": "TLC",
-    "sources": {
-      "streams": [
-        "https://s7.merlive.am/tlc/index.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "OfmMpkKE1FtNkl",
     "name": "TLC",
     "sources": {
@@ -850,6 +893,20 @@
       "deu"
     ],
     "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "b3blaDnJSOrN5V",
+    "name": "TLC Latin America Panregional",
+    "sources": {
+      "streams": [
+        "https://cdnbarinas.tvzamora.com/tlc/index.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "us",
     "isGeoBlocked": false
   },
   {

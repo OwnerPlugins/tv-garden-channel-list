@@ -271,8 +271,23 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "nSzgFY1wA728Rf",
-    "name": "Disney Channel",
+    "nanoid": "kxfwLfpFpzHMm2",
+    "name": "Deluxe Rap",
+    "sources": {
+      "streams": [
+        "https://sdn-global-live-streaming-packager-cache.3qsdn.com/65183/65183_264_live.m3u8"
+      ]
+    },
+    "languages": [
+      "deu",
+      "eng"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "O57Jdpg8uKVoab",
+    "name": "Disney TV",
     "sources": {
       "streams": [
         "https://s6.hopslan.com/disneyX/index.m3u8"
@@ -441,6 +456,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "0deWs8tTLyJPRE",
+    "name": "FilmGold Germany",
+    "sources": {
+      "streams": [
+        "https://mainstreamfilmgold-rakuten.amagi.tv/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "CiGC7hiaz7dMhM",
     "name": "Filstalwelle",
     "sources": {
@@ -502,7 +531,7 @@
     "name": "Glück Auf TV - Mittel Erzgebirgs Fernsehen",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/JLFyG5N_R_Y"
+        "https://www.youtube-nocookie.com/embed/Wt3Nn7bOzfA"
       ]
     },
     "languages": [
@@ -646,7 +675,7 @@
         "https://sdn-global-live-streaming-packager-cache.3qsdn.com/7441/7441_264_live.m3u8"
       ],
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/chgB3cTZzR8"
+        "https://www.youtube-nocookie.com/embed/GDASUedmRnQ"
       ]
     },
     "languages": [
@@ -688,7 +717,7 @@
     "name": "Kanal 9 Erzgebirge",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/6nImc5InU24"
+        "https://www.youtube-nocookie.com/embed/TKARhddYOS4"
       ]
     },
     "languages": [
@@ -1116,20 +1145,6 @@
     "sources": {
       "streams": [
         "https://s.ok54.de/abr_okkl/webstream/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "deu"
-    ],
-    "country": "de",
-    "isGeoBlocked": true
-  },
-  {
-    "nanoid": "0ATgctzwJhYRU7",
-    "name": "OK Kassel",
-    "sources": {
-      "streams": [
-        "https://s.ok54.de/mok-ks/kassel/playlist.m3u8"
       ]
     },
     "languages": [

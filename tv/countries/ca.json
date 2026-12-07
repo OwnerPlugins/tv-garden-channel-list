@@ -398,6 +398,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "ZjrdyB3hSZu0bK",
+    "name": "CP24",
+    "sources": {
+      "streams": [
+        "https://tvsen6.aynaott.com/cp24/index.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "ca",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "ZXvLfybRDCi9xD",
     "name": "DesheBideshe TV",
     "sources": {
@@ -586,9 +600,9 @@
     "name": "Gusto TV",
     "sources": {
       "streams": [
+        "https://amg01077-gusto-gustous-firetv.amagi.tv/playlist.m3u8",
         "https://e75fc053c0d2406fb74cdd71d77e1a7f.mediatailor.us-east-1.amazonaws.com/v1/master/f4e8c53a8367a5b58e20ce054ea3ce25a3e904d3/RakutenTV-eu_GustoTV/playlist.m3u8",
-        "https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01077-gustoworldwidem-gustotvnz-samsungnz/playlist.m3u8",
-        "https://d31d5kw64c7b6i.cloudfront.net/v1/gustotv_samsung/samsungheadend_us/latest/main/hls/playlist.m3u8"
+        "https://gusto-xumo.amagi.tv/playlist.m3u8"
       ]
     },
     "languages": [
@@ -939,9 +953,9 @@
     "name": "Love Nature",
     "sources": {
       "streams": [
-        "https://aegis-cloudfront-1.tubi.video/6d6d0f24-8445-4b4c-bdf6-44f9e38beaa4/playlist.m3u8",
         "https://amg01515-amg01515c26-xumo-us-4765.playouts.now.amagi.tv/playlist.m3u8",
-        "https://mumbai-edge.smartplaytv.in/LoveNature/index.m3u8"
+        "https://mumbai-edge.smartplaytv.in/LoveNature/index.m3u8",
+        "https://bamus-klowdtv.amagi.tv/playlist.m3u8"
       ]
     },
     "languages": [
@@ -1008,6 +1022,20 @@
     "sources": {
       "streams": [
         "https://lotus.stingray.com/manifest/cmusic-cme004-montreal/samsungtvplus/master.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "ca",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "PcZvzmtUOxudPS",
+    "name": "NACTV",
+    "sources": {
+      "streams": [
+        "https://stream2.pivotalelements.com/memfs/2d2e1038-9eb2-44df-a9b9-109de5752f3b_output_0.m3u8"
       ]
     },
     "languages": [
@@ -1999,7 +2027,7 @@
     "name": "Super Simple: Bedtime Songs",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/WShNs2BFkFg"
+        "https://www.youtube-nocookie.com/embed/9Z45x9CvY88"
       ]
     },
     "languages": [
@@ -2013,7 +2041,7 @@
     "name": "Super Simple: Simple Songs",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/dzX7JQGOPNQ"
+        "https://www.youtube-nocookie.com/embed/fad_HOcZa_k"
       ]
     },
     "languages": [
@@ -2056,20 +2084,6 @@
     "sources": {
       "streams": [
         "https://littonjackhannah-samsungca.amagi.tv/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "ca",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "ExqfRu5vFNM6yj",
-    "name": "Total Crime CA",
-    "sources": {
-      "streams": [
-        "https://aegis-cloudfront-1.tubi.video/b062c287-a170-47df-99e4-f5dcd441ee59/playlist.m3u8"
       ]
     },
     "languages": [
@@ -2182,7 +2196,7 @@
     "name": "TV Témis",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/68yw-h-yegQ"
+        "https://www.youtube-nocookie.com/embed/Rm8HsXiok3I"
       ]
     },
     "languages": [
@@ -2239,7 +2253,7 @@
     "name": "WatchMojo.com",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/AHa_Uz50sJk"
+        "https://www.youtube-nocookie.com/embed/1Hdtyu7h1tU"
       ]
     },
     "languages": [

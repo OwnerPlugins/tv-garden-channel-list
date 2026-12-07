@@ -70,39 +70,11 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "PuOdackS09IXBO",
-    "name": "Bolivia TV",
-    "sources": {
-      "streams": [
-        "https://hls.tvabierta.net/hls/boliviatv.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "bo",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "2TeFmbSu18GnAQ",
     "name": "Cadena A",
     "sources": {
       "streams": [
         "https://5fe2654d6127d.streamlock.net/cadenaa/videocadenaa/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "bo",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "a4t8RnzrRQKmak",
-    "name": "Canal 14 Valle Alto Television",
-    "sources": {
-      "streams": [
-        "https://stmv1.voxtvhd.com.br/vavizacli/vavizacli/playlist.m3u8"
       ]
     },
     "languages": [
@@ -131,6 +103,20 @@
     "sources": {
       "streams": [
         "https://tv.cineramatvbo.com/hls/stream.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "bo",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "akq6bIXARa2TVy",
+    "name": "Conectatel TV",
+    "sources": {
+      "streams": [
+        "https://edge.enhdtv.com/conectatel/index.m3u8"
       ]
     },
     "languages": [
@@ -173,6 +159,20 @@
     "sources": {
       "streams": [
         "https://master.tucableip.com/dmoda/index.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "bo",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "N9Vd90s6QdIrZW",
+    "name": "DT Play",
+    "sources": {
+      "streams": [
+        "https://stmv1.deportetotal.com.bo/demo/demo/playlist.m3u8"
       ]
     },
     "languages": [
@@ -242,8 +242,7 @@
     "name": "Gigavision",
     "sources": {
       "streams": [
-        "https://tv2.bitstreaming.net:3576/multi_live/play.m3u8",
-        "https://tv.bitstreaming.net:3348/live/gigavisionlive.m3u8"
+        "https://tv2.bitstreaming.net:3576/multi_live/play.m3u8"
       ]
     },
     "languages": [
@@ -253,11 +252,11 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "3qll92K68H7fAm",
-    "name": "GO TV",
+    "nanoid": "sECD5PVftZGIOt",
+    "name": "GoGoPlayTV",
     "sources": {
       "streams": [
-        "https://stmv1.voxtvhd.com.br/vavizacli/vavizacli/playlist.m3u8"
+        "https://183.giatvcdn.com/giatv/giatv-NEOGOGOPLAY/NEOGOGOPLAY/playlist.m3u8"
       ]
     },
     "languages": [
@@ -272,6 +271,21 @@
     "sources": {
       "streams": [
         "https://tv.centaurychile.com/imperial/streams/EnCyCiwNLsqEQ2kv2852222720686498.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "bo",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "p4RUs4APE7OSx0",
+    "name": "Interactivo Television",
+    "sources": {
+      "streams": [
+        "https://mist89.homestreamiptv.com/hls/interactivotv/index.m3u8",
+        "https://mist89.homestreamiptv.com/hls/interactivotv2/index.m3u8"
       ]
     },
     "languages": [
@@ -309,6 +323,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "57bKTzdeByQ32v",
+    "name": "MegaTV Yacuiba",
+    "sources": {
+      "streams": [
+        "https://edge.enhdtv.com/8220/index.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "bo",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "YIKke4PY7wnkdl",
     "name": "Palenque TV",
     "sources": {
@@ -323,11 +351,11 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "Q1DpAyjLmeLL9v",
-    "name": "PI MEDIA TV",
+    "nanoid": "ctXKtPRIVgnD2j",
+    "name": "Poder de Dios TV",
     "sources": {
       "streams": [
-        "https://183.giatvcdn.com/ssh101/ssh101/bolivianews/playlist.m3u8"
+        "https://s3.tvdatta.com:3846/live/poderdedioslive.m3u8"
       ]
     },
     "languages": [
@@ -337,11 +365,11 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "ctXKtPRIVgnD2j",
-    "name": "Poder de Dios TV",
+    "nanoid": "4frDgMPDz0NOom",
+    "name": "PTV",
     "sources": {
       "streams": [
-        "https://s3.tvdatta.com:3846/live/poderdedioslive.m3u8"
+        "https://tv3.bitstreaming.net/hls/ptv-bolivia.m3u8"
       ]
     },
     "languages": [
@@ -393,6 +421,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "OPWUaOk2V7zsOP",
+    "name": "Radio Mega TV Amazonia",
+    "sources": {
+      "streams": [
+        "https://ares.disfrutaenlared.com:1936/megatv/megatv/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "bo",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "5l0fINLf3yaxrw",
     "name": "Radio TV Mega",
     "sources": {
@@ -416,6 +458,34 @@
     },
     "languages": [
       "spa"
+    ],
+    "country": "bo",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "jesOsAnSntYFJW",
+    "name": "Red America TV",
+    "sources": {
+      "streams": [
+        "https://edge.enhdtv.com/redamerica/index.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "bo",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "hzi4nlNP3J2X8P",
+    "name": "Red CCTV",
+    "sources": {
+      "streams": [
+        "https://ares.disfrutaenlared.com:1936/redcctv/redcctv/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
     ],
     "country": "bo",
     "isGeoBlocked": false
@@ -493,11 +563,12 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "QDaNWXkHDkKiy2",
-    "name": "Sol TV",
+    "nanoid": "za6KpDi86ZZAJu",
+    "name": "SPC Canal 15",
     "sources": {
       "streams": [
-        "https://edge.enhdtv.com/soltv/index.m3u8"
+        "https://183.giatvcdn.com/giatv/giatv-1762252013SPC/1762252013SPC/playlist.m3u8",
+        "https://tv.centaurychile.com/magicatv/streams/22AdscM3Y6Un17Zo4747081346569358.m3u8"
       ]
     },
     "languages": [
@@ -512,20 +583,6 @@
     "sources": {
       "streams": [
         "https://183.giatvcdn.com/ssh101/ssh101/ok2026/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "bo",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "87xKAUIruoYGZK",
-    "name": "TDT Multimedia",
-    "sources": {
-      "streams": [
-        "https://video01.brascast.com/juan6318/juan6318/playlist.m3u8"
       ]
     },
     "languages": [
@@ -667,6 +724,20 @@
     "sources": {
       "streams": [
         "https://mdstrm.com/live-stream-playlist/692b7e7ac84183fcf9e3462d.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "bo",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "S7Fex9xnCzaimZ",
+    "name": "Unitel Tarija",
+    "sources": {
+      "streams": [
+        "https://edge.enhdtv.com/global/index.m3u8"
       ]
     },
     "languages": [
