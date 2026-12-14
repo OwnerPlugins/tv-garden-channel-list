@@ -128,20 +128,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "VCFZo6dbs3n20W",
-    "name": "DGV",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/8YhkDUEiigI"
-      ]
-    },
-    "languages": [
-      "vie"
-    ],
-    "country": "vn",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "YbJKFpPbkRwCoQ",
     "name": "Dien Bien TV",
     "sources": {
@@ -161,6 +147,7 @@
     "sources": {
       "streams": [
         "https://freem3u.xyz/api/live/play.m3u8?vid=53",
+        "https://vtvgoliveapp1-aws-plus-tn.vtvdigital.vn/aws-dp/dongnai1tv/playlist.m3u8",
         "https://vtvgolive-ott3.vtvdigital.vn/live/dongnai1tv/chunklist_2.m3u8"
       ]
     },
@@ -191,6 +178,20 @@
     "sources": {
       "streams": [
         "https://vtvgolive-ott4.vtvdigital.vn/live/hagiangtv/chunklist_2.m3u8"
+      ]
+    },
+    "languages": [
+      "vie"
+    ],
+    "country": "vn",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "k5tzKDBaxQBhYs",
+    "name": "HiTV",
+    "sources": {
+      "streams": [
+        "https://freem3u.xyz/api/live/play.m3u8?vid=32"
       ]
     },
     "languages": [
@@ -992,6 +993,20 @@
     "sources": {
       "streams": [
         "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv9/master.m3u8"
+      ]
+    },
+    "languages": [
+      "vie"
+    ],
+    "country": "vn",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "XhfP5DtAXLd79N",
+    "name": "YouTV",
+    "sources": {
+      "streams": [
+        "https://freem3u.xyz/api/live/play.m3u8?vid=31"
       ]
     },
     "languages": [

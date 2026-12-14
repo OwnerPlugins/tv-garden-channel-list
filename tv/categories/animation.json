@@ -5,6 +5,9 @@
     "sources": {
       "streams": [
         "https://3abn.bozztv.com/3abn2/Kids_live/smil:Kids_live.smil/playlist.m3u8"
+      ],
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/dKmlCyqP3zs"
       ]
     },
     "languages": [
@@ -84,6 +87,34 @@
     "isGeoBlocked": true
   },
   {
+    "nanoid": "g98jGE3x8BLOwt",
+    "name": "Adult Swim: Aqua Teen Hunger Force",
+    "sources": {
+      "streams": [
+        "https://adultswim-vodlive.cdn.turner.com/live/aqua-teen/stream.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": true
+  },
+  {
+    "nanoid": "OxwNQQsXdIxwrS",
+    "name": "Adult Swim: Robot Chicken",
+    "sources": {
+      "streams": [
+        "https://adultswim-vodlive.cdn.turner.com/live/robot-chicken/stream.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": true
+  },
+  {
     "nanoid": "BDVUYXaNXNi52q",
     "name": "Amazing World of Gumball",
     "sources": {
@@ -140,6 +171,34 @@
     "isGeoBlocked": true
   },
   {
+    "nanoid": "4EL7zKruOijPCY",
+    "name": "ANTENNA Anime",
+    "sources": {
+      "streams": [
+        "https://live.antenna-tv.com/anime/index.m3u8"
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "ru",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "WOTCp5yMgwOufN",
+    "name": "ANTENNA Cartoons",
+    "sources": {
+      "streams": [
+        "https://live.antenna-tv.com/multfilmy/index.m3u8"
+      ]
+    },
+    "languages": [
+      "rus"
+    ],
+    "country": "ru",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "724JcFRQ3UIDmr",
     "name": "Aqua Teen Hunger Force",
     "sources": {
@@ -165,6 +224,20 @@
       "fra"
     ],
     "country": "fr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "oYDC5ZqjGmEBIk",
+    "name": "Botflix Kids",
+    "sources": {
+      "streams": [
+        "https://hls.botflix.tv/kids/index.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
     "isGeoBlocked": false
   },
   {
@@ -337,6 +410,21 @@
       "spa"
     ],
     "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "WyQIvG6nRolbpZ",
+    "name": "Disney Channel Latin America Panregional HD",
+    "sources": {
+      "streams": [
+        "https://cdnbarinas.tvzamora.com/disneychannel/index.m3u8"
+      ]
+    },
+    "languages": [
+      "por",
+      "spa"
+    ],
+    "country": "ar",
     "isGeoBlocked": false
   },
   {
@@ -681,9 +769,9 @@
     "name": "Mr. Bean Animated",
     "sources": {
       "streams": [
-        "https://amg00627-amg00627c28-rakuten-uk-3984.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanukcc-rakutenuk/playlist.m3u8",
+        "https://amg00627-amg00627c23-samsung-au-4110.playouts.now.amagi.tv/playlist.m3u8",
         "https://d2t1w90tnft92.cloudfront.net/Mr_Bean_Animated.m3u8",
-        "https://amg00627-amg00627c23-samsung-au-4110.playouts.now.amagi.tv/playlist.m3u8"
+        "https://amg00627-amg00627c23-samsung-gb-3927.playouts.now.amagi.tv/playlist.m3u8"
       ]
     },
     "languages": [
@@ -739,6 +827,7 @@
     "name": "NickOnline",
     "sources": {
       "streams": [
+        "https://x1co.com.br/hls/stream.m3u8",
         "https://x1colegal.com/hls/stream.m3u8"
       ]
     },
@@ -767,7 +856,7 @@
     "name": "PJ Masks Brasil",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/cdpOo-VPl3M"
+        "https://www.youtube-nocookie.com/embed/RkBIHgLQqPQ"
       ]
     },
     "languages": [
@@ -788,6 +877,20 @@
       "eng"
     ],
     "country": "us",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Yx7Z2kDW9cZ2D1",
+    "name": "Quantum",
+    "sources": {
+      "streams": [
+        "https://cdn.kift.live/live/quantumtvla/index.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "sv",
     "isGeoBlocked": false
   },
   {
@@ -826,20 +929,6 @@
     "sources": {
       "youtube": [
         "https://www.youtube-nocookie.com/embed/s4qIdyuvh30"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "uk",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "Kfvf3u3DJLtcM5",
-    "name": "Shaun the Sheep Official",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/GQEwfiHngzg"
       ]
     },
     "languages": [
@@ -1132,48 +1221,6 @@
       "eng"
     ],
     "country": "ca",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "yxnA1ZxHgc48wp",
-    "name": "WOW Kidz Hindi",
-    "sources": {
-      "streams": [
-        "https://yuppparoriglin.akamaized.net/181224/smil:wowkidzhindi.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b"
-      ]
-    },
-    "languages": [
-      "hin"
-    ],
-    "country": "in",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "OZ8dubpH2v68hz",
-    "name": "WOW Kidz Tamil",
-    "sources": {
-      "streams": [
-        "https://yuppparoriglin.akamaized.net/181224/smil:wowkidztam.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b"
-      ]
-    },
-    "languages": [
-      "tam"
-    ],
-    "country": "in",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "nbCodEoVNT8ubp",
-    "name": "WOW Kidz Telugu",
-    "sources": {
-      "streams": [
-        "https://yuppparoriglin.akamaized.net/181224/smil:wowkidztelgu.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b"
-      ]
-    },
-    "languages": [
-      "tel"
-    ],
-    "country": "in",
     "isGeoBlocked": false
   },
   {

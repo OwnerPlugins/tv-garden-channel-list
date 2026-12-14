@@ -286,34 +286,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "O57Jdpg8uKVoab",
-    "name": "Disney TV",
-    "sources": {
-      "streams": [
-        "https://s6.hopslan.com/disneyX/index.m3u8"
-      ]
-    },
-    "languages": [
-      "deu"
-    ],
-    "country": "de",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "lDd41XpB2oD9jd",
-    "name": "DMAX",
-    "sources": {
-      "streams": [
-        "https://s6.hopslan.com/dmaxX/index.m3u8"
-      ]
-    },
-    "languages": [
-      "deu"
-    ],
-    "country": "de",
-    "isGeoBlocked": true
-  },
-  {
     "nanoid": "04DHM2NaCjakkb",
     "name": "DMF",
     "sources": {
@@ -363,8 +335,8 @@
     "name": "DW English",
     "sources": {
       "streams": [
-        "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8",
         "https://amg01644-amg01644c1-amgplt0343.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01644-amg01644c1-amgplt0343/playlist.m3u8",
+        "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8",
         "https://freem3u.xyz/api/live/play.m3u8?vid=109"
       ],
       "youtube": [
@@ -499,6 +471,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "6ftPsR4C1PTDrI",
+    "name": "Fluss Monster",
+    "sources": {
+      "streams": [
+        "https://rivermonstergermany-rakuten.amagi.tv/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "cmt0eNnG0G5SGu",
     "name": "Franken Fernsehen",
     "sources": {
@@ -531,7 +517,7 @@
     "name": "Glück Auf TV - Mittel Erzgebirgs Fernsehen",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/Wt3Nn7bOzfA"
+        "https://www.youtube-nocookie.com/embed/nId9HuEe6-s"
       ]
     },
     "languages": [
@@ -699,25 +685,11 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "RefcIuSWqtTcds",
-    "name": "kabel eins Doku",
-    "sources": {
-      "streams": [
-        "https://s6.hopslan.com/dokuX/index.m3u8"
-      ]
-    },
-    "languages": [
-      "deu"
-    ],
-    "country": "de",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "BwAEx0LmqBTmqp",
     "name": "Kanal 9 Erzgebirge",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/TKARhddYOS4"
+        "https://www.youtube-nocookie.com/embed/qrLROl-h7LE"
       ]
     },
     "languages": [
@@ -928,6 +900,20 @@
     "isGeoBlocked": true
   },
   {
+    "nanoid": "4YOpv1CYox1W50",
+    "name": "Naruto Germany",
+    "sources": {
+      "streams": [
+        "https://palatinmedia-naruto-rakuten.amagi.tv/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "ZUrwxBDVVmyicG",
     "name": "NDR Fernsehen International",
     "sources": {
@@ -1089,6 +1075,20 @@
     "sources": {
       "streams": [
         "https://hls1.wtnet.de/noa4/apple/wifi6500.m3u8"
+      ]
+    },
+    "languages": [
+      "deu"
+    ],
+    "country": "de",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "n5ymbDrWCTS135",
+    "name": "NordTV24",
+    "sources": {
+      "streams": [
+        "https://live.nordtv24.eu/live_ntv24_b08e4fc321864e90/index.m3u8"
       ]
     },
     "languages": [
@@ -1271,20 +1271,6 @@
     "sources": {
       "streams": [
         "https://dash4.antik.sk/live/test_pro_sieben_tizen/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "deu"
-    ],
-    "country": "de",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "ZDDOpXN3O4NOok",
-    "name": "ProSieben Maxx",
-    "sources": {
-      "streams": [
-        "https://s6.hopslan.com/pro7maxxX/index.m3u8"
       ]
     },
     "languages": [
@@ -1478,41 +1464,11 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "brqnNRKBRjnKyb",
-    "name": "RTL Super",
-    "sources": {
-      "streams": [
-        "https://s6.hopslan.com/superX/index.m3u8",
-        "https://dash4.antik.sk/live/test_super_rtl_tizen/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "deu"
-    ],
-    "country": "de",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "g84vhHwCj4wZxe",
     "name": "RTL Zwei",
     "sources": {
       "streams": [
-        "https://s6.hopslan.com/rtl2q/index.m3u8",
         "https://dash4.antik.sk/live/test_rtl_zwei_tizen/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "deu"
-    ],
-    "country": "de",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "2JS34GnR0Dkvz5",
-    "name": "RTLup",
-    "sources": {
-      "streams": [
-        "https://s6.hopslan.com/rtltupz/index.m3u8"
       ]
     },
     "languages": [
@@ -1652,7 +1608,7 @@
     "name": "Shop LC",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/xJjQOnixRtA"
+        "https://www.youtube-nocookie.com/embed/swgi7vgWTXc"
       ]
     },
     "languages": [
@@ -1816,21 +1772,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "JC3Zk1LuuJp1Jk",
-    "name": "TELE 5",
-    "sources": {
-      "streams": [
-        "https://s6.hopslan.com/tele5X/index.m3u8"
-      ]
-    },
-    "languages": [
-      "deu",
-      "eng"
-    ],
-    "country": "de",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "APsiDTtaBUvYQA",
     "name": "teltOwkanal",
     "sources": {
@@ -1845,11 +1786,11 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "OfmMpkKE1FtNkl",
-    "name": "TLC",
+    "nanoid": "Dh2uUg08yXJN7u",
+    "name": "Tennis Channel Germany",
     "sources": {
       "streams": [
-        "https://s6.hopslan.com/tlcX/index.m3u8"
+        "https://tennischanneldeu-rakuten.amagi.tv/playlist.m3u8"
       ]
     },
     "languages": [
@@ -2020,20 +1961,6 @@
     "sources": {
       "streams": [
         "https://dash4.antik.sk/live/test_vox_tizen/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "deu"
-    ],
-    "country": "de",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "Lg3PgvxOIIrtOV",
-    "name": "Voxup",
-    "sources": {
-      "streams": [
-        "https://s6.hopslan.com/voxupz/index.m3u8"
       ]
     },
     "languages": [
@@ -2304,8 +2231,8 @@
     "name": "ZDFinfo",
     "sources": {
       "streams": [
-        "https://zdf-hls-17.akamaized.net/hls/live/2016500/de/high/master.m3u8",
-        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/zdfinfo/live.livx/playlist.m3u8"
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/zdfinfo/live.livx/playlist.m3u8",
+        "https://zdf-hls-17.akamaized.net/hls/live/2016500/de/high/master.m3u8"
       ]
     },
     "languages": [
@@ -2319,8 +2246,8 @@
     "name": "ZDFneo",
     "sources": {
       "streams": [
-        "https://zdf-hls-16.akamaized.net/hls/live/2016499/de/high/master.m3u8",
-        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/zdfneo/live.livx/playlist.m3u8"
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/zdfneo/live.livx/playlist.m3u8",
+        "https://zdf-hls-16.akamaized.net/hls/live/2016499/de/high/master.m3u8"
       ]
     },
     "languages": [

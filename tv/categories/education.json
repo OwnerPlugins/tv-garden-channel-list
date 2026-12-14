@@ -14,6 +14,34 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "rWtKJSewbglBpX",
+    "name": "Agro TV",
+    "sources": {
+      "streams": [
+        "https://agro.fatihdemirsoy.com:8181/memfs/master.m3u8"
+      ]
+    },
+    "languages": [
+      "tur"
+    ],
+    "country": "tr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "2iEMu7y7Pfmad9",
+    "name": "Al Hiwar TV",
+    "sources": {
+      "streams": [
+        "https://mn-nl.mncdn.com/alhiwar_live/smil:alhiwar.smil/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "ara"
+    ],
+    "country": "uk",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "sqyRj6w6s9a5QQ",
     "name": "Animaux",
     "sources": {
@@ -114,6 +142,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "ZQE8Kkj7LLaHHY",
+    "name": "BVG",
+    "sources": {
+      "streams": [
+        "https://mumt05.tangotv.in/87NeALx2BVG/index.m3u8"
+      ]
+    },
+    "languages": [
+      "hin"
+    ],
+    "country": "in",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "7vuNKG15VuJZNX",
     "name": "Campus TV",
     "sources": {
@@ -189,9 +231,6 @@
     "sources": {
       "streams": [
         "https://live.artidijitalmedya.com/artidijital_ciftcitv/ciftcitv/playlist.m3u8"
-      ],
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/GjoM7QP_APM"
       ]
     },
     "languages": [
@@ -206,20 +245,6 @@
     "sources": {
       "streams": [
         "https://classicarts.akamaized.net/hls/live/1024257/CAS/master.m3u8"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "us",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "fT1CQ25imNXXMk",
-    "name": "Cloudflare TV",
-    "sources": {
-      "streams": [
-        "https://cloudflare.tv/hls/live.m3u8"
       ]
     },
     "languages": [
@@ -268,20 +293,6 @@
       "eng"
     ],
     "country": "us",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "9L2pscQHcBOxS5",
-    "name": "Da Vinci",
-    "sources": {
-      "streams": [
-        "https://stream8.cinerama.uz/1231/tracks-v1a1/mono.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
     "isGeoBlocked": false
   },
   {
@@ -597,20 +608,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "lMbPpHBoCjzoLt",
-    "name": "Doctor",
-    "sources": {
-      "streams": [
-        "https://stream8.cinerama.uz/1409/tracks-v1a1/mono.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "AY9El1RUmBJaPD",
     "name": "Earthquake Alert Channel",
     "sources": {
@@ -622,6 +619,34 @@
       "jpn"
     ],
     "country": "jp",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "o1ZCj1yQeD7Xnc",
+    "name": "EBC General Education",
+    "sources": {
+      "streams": [
+        "https://iptv.ebc.edu.kh/iptv/channel/1.m3u8"
+      ]
+    },
+    "languages": [
+      "khm"
+    ],
+    "country": "kh",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "giP8gsCtm4HmkP",
+    "name": "EBC Lifelong Learning",
+    "sources": {
+      "streams": [
+        "https://iptv.ebc.edu.kh/iptv/channel/2.m3u8"
+      ]
+    },
+    "languages": [
+      "khm"
+    ],
+    "country": "kh",
     "isGeoBlocked": false
   },
   {
@@ -730,7 +755,6 @@
     "name": "English Club TV",
     "sources": {
       "streams": [
-        "https://stream8.cinerama.uz/1442/tracks-v1a1/mono.m3u8",
         "https://dash2.antik.sk/live/test_ectv_hd_1200/playlist.m3u8"
       ]
     },
@@ -798,6 +822,21 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "fR7MSuP0ZbsNrr",
+    "name": "iHypnosis TV",
+    "sources": {
+      "streams": [
+        "https://tv.ihypnosis.org.uk/live/index.m3u8"
+      ]
+    },
+    "languages": [
+      "ces",
+      "eng"
+    ],
+    "country": "uk",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "9NYf5msdVIxgC1",
     "name": "ILCE Canal 15 Summa Saberes",
     "sources": {
@@ -837,6 +876,20 @@
       "spa"
     ],
     "country": "mx",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "sxcOVBdgNZ3j3j",
+    "name": "Kan Educational",
+    "sources": {
+      "streams": [
+        "https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/kan_edu/live.livx/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "heb"
+    ],
+    "country": "il",
     "isGeoBlocked": false
   },
   {
@@ -966,6 +1019,34 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "vGCm6ufhO0hHv0",
+    "name": "MediBizTV",
+    "sources": {
+      "streams": [
+        "https://43wrzjnpqoxe-hls-live.wmncdn.net/marinebiztvlive/marinebiztvlive/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "in",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "tqCNZa0HLCee0u",
+    "name": "Midpen Media Center Channel 28",
+    "sources": {
+      "streams": [
+        "https://5c2974786200d.streamlock.net/live-chan28/ngrp:ch28_all/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "ZPgJUziKYvsqXI",
     "name": "Monroe Community Media Education Channel",
     "sources": {
@@ -1061,6 +1142,20 @@
       "kor"
     ],
     "country": "kr",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "hIYVsCz4uowIXU",
+    "name": "Paighan TV",
+    "sources": {
+      "streams": [
+        "https://cdn4.mjunoon.tv:8087/streamtest/107M/chunks.m3u8"
+      ]
+    },
+    "languages": [
+      "urd"
+    ],
+    "country": "pk",
     "isGeoBlocked": false
   },
   {
@@ -1275,20 +1370,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "GyYMyUUtPptNeI",
-    "name": "Rinjani TV",
-    "sources": {
-      "streams": [
-        "https://rinjanitv.cloud/hls/tvkabel.m3u8"
-      ]
-    },
-    "languages": [
-      "ind"
-    ],
-    "country": "id",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "sI8hLOEw48l5jP",
     "name": "Santa Cecilia TV",
     "sources": {
@@ -1356,6 +1437,20 @@
       "spa"
     ],
     "country": "hn",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "c0t3w9rs29fRKj",
+    "name": "Tele UV",
+    "sources": {
+      "streams": [
+        "https://58fe359775f31.streamlock.net/tvuv/myStream/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "mx",
     "isGeoBlocked": false
   },
   {
@@ -1513,6 +1608,34 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "BCqlMDAwIJgW3B",
+    "name": "UAA TV",
+    "sources": {
+      "streams": [
+        "https://5fe2654d6127d.streamlock.net/uaa2/videouaa2/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "mx",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "nUffqJMbl9nOXk",
+    "name": "UCSG TV",
+    "sources": {
+      "streams": [
+        "https://webcato.laouy.win/canal/index.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "ec",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "jzeCGcHiZBHblX",
     "name": "UCTV",
     "sources": {
@@ -1524,20 +1647,6 @@
       "eng"
     ],
     "country": "us",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "iWGHAsKBO7BMS5",
-    "name": "UMAGTV",
-    "sources": {
-      "streams": [
-        "https://tls-cl.cdnz.cl/umag1/ngrp:live_all/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "cl",
     "isGeoBlocked": false
   },
   {
@@ -1597,6 +1706,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "JvGEcuMecAcih8",
+    "name": "Unison TV",
+    "sources": {
+      "streams": [
+        "https://stream.unison.mx/hls/unisontvatem.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "mx",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "7UeLUueVRqvHR1",
     "name": "Unisul TV",
     "sources": {
@@ -1615,7 +1738,7 @@
     "name": "Uniwersytet im. Adama Mickiewicza w Poznaniu",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/zgK1pcIO-PM"
+        "https://www.youtube-nocookie.com/embed/kOjlJijMGng"
       ]
     },
     "languages": [
@@ -1685,9 +1808,9 @@
     "name": "WildEarth",
     "sources": {
       "streams": [
-        "https://wildearth-xumo.amagi.tv/master.m3u8",
+        "https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01290-wildearth-oando/playlist.m3u8",
         "https://dqga3jatxofgx.cloudfront.net/WildEarth.m3u8",
-        "https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01290-wildearth-oando/playlist.m3u8"
+        "https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01290-wildearthmediap-wildearth-samsungnl/playlist.m3u8"
       ]
     },
     "languages": [

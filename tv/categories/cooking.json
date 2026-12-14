@@ -5,8 +5,8 @@
     "sources": {
       "streams": [
         "https://amg01420-americastestkitchen-amg01420c1-vizio-us-887.playouts.now.amagi.tv/playlist/amg01420-americastestkitchen-americastestkitchen-vizious/playlist.m3u8",
-        "https://amg01420-americastestkitchen-amg01420c1-xumo-us-878.playouts.now.amagi.tv/playlist.m3u8",
-        "https://pb-zwcfuzg8t5abc.akamaized.net/Americas_Test_Kitchen.m3u8"
+        "https://pb-zwcfuzg8t5abc.akamaized.net/Americas_Test_Kitchen.m3u8",
+        "https://amg01420-americastestkitchen-amg01420c1-xumo-us-878.playouts.now.amagi.tv/playlist.m3u8"
       ]
     },
     "languages": [
@@ -173,6 +173,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "ZlkeMII1Cl5GKN",
+    "name": "Food Network",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/ND6X32iwAys"
+      ]
+    },
+    "languages": [
+      "eng"
+    ],
+    "country": "us",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "YVqA4f9Dt2VFIt",
     "name": "Food Network Latin America",
     "sources": {
@@ -187,13 +201,27 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "8Nr0qRqWClGSWP",
+    "name": "Foody",
+    "sources": {
+      "streams": [
+        "https://r.il.cdn-redge.media/livehls/oil/freetv/live/foody/live.livx/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "heb"
+    ],
+    "country": "il",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "D9wYQdvH3cwnxL",
     "name": "Gusto TV",
     "sources": {
       "streams": [
         "https://amg01077-gusto-gustous-firetv.amagi.tv/playlist.m3u8",
         "https://e75fc053c0d2406fb74cdd71d77e1a7f.mediatailor.us-east-1.amazonaws.com/v1/master/f4e8c53a8367a5b58e20ce054ea3ce25a3e904d3/RakutenTV-eu_GustoTV/playlist.m3u8",
-        "https://gusto-xumo.amagi.tv/playlist.m3u8"
+        "https://d31d5kw64c7b6i.cloudfront.net/v1/gustotv_samsung/samsungheadend_us/latest/main/hls/playlist.m3u8"
       ]
     },
     "languages": [
@@ -242,20 +270,6 @@
       "ara"
     ],
     "country": "jo",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "1egBeflBxWtgjC",
-    "name": "Kuhnya",
-    "sources": {
-      "streams": [
-        "https://stream8.cinerama.uz/1236/tracks-v1a1/mono.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
     "isGeoBlocked": false
   },
   {
@@ -315,27 +329,13 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "AU79Q982Hd3lD2",
-    "name": "Tastemade en Espanol",
-    "sources": {
-      "streams": [
-        "https://tastemadees16us-xumo.amagi.tv/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "us",
-    "isGeoBlocked": true
-  },
-  {
     "nanoid": "YllG7rP25m7zOt",
     "name": "Tastemade Travel",
     "sources": {
       "streams": [
         "https://amg00047-tastemade-amg00047c3-cineverse-us-1360.playouts.now.amagi.tv/playlist/amg00047-tastemadefast-tastemadetravel-cineverseus/playlist.m3u8",
-        "https://tm-tmtar-xumo.amagi.tv/playlist.m3u8",
-        "https://d6ef3usc6d9cl.cloudfront.net/Tastemade_Travel.m3u8"
+        "https://d6ef3usc6d9cl.cloudfront.net/Tastemade_Travel.m3u8",
+        "https://tm-tmtar-xumo.amagi.tv/playlist.m3u8"
       ]
     },
     "languages": [
@@ -359,20 +359,6 @@
     ],
     "country": "us",
     "isGeoBlocked": true
-  },
-  {
-    "nanoid": "n24WKhfbAy2vvs",
-    "name": "Telecafe",
-    "sources": {
-      "streams": [
-        "https://stream8.cinerama.uz/1035/tracks-v1a1/mono.m3u8"
-      ]
-    },
-    "languages": [
-      "rus"
-    ],
-    "country": "ru",
-    "isGeoBlocked": false
   },
   {
     "nanoid": "2gvbHx7OrU70G2",

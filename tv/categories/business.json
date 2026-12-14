@@ -103,6 +103,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "KsjaxPP1L7V1lh",
+    "name": "Biznes TV",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/olB4TNoVeyc"
+      ]
+    },
+    "languages": [
+      "aze"
+    ],
+    "country": "az",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "FjXyVOsqcRFgVP",
     "name": "Bloomberg Business News",
     "sources": {
@@ -202,20 +216,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "K4DoGz5aRpSeyC",
-    "name": "Canal E",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/Vc53jfp-SkE"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "ar",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "0w7Ai7GtLMZNLS",
     "name": "Canal Pro",
     "sources": {
@@ -245,12 +245,26 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "9pIQ8aGJ6RFrBk",
+    "name": "Champion TV",
+    "sources": {
+      "streams": [
+        "https://stream.berosat.live/hls/champion-tv/champion-tv.m3u8"
+      ]
+    },
+    "languages": [
+      "fra"
+    ],
+    "country": "ci",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "vrlS9LYggqZr3W",
     "name": "Class CNBC",
     "sources": {
       "streams": [
-        "https://www.dailymotion.com/cdn/live/video/x91c8ww.m3u8?sec=D9OwEfHs-e7O6pQ-qlnROg",
-        "https://amg14891-amg14891c5-amgplt0020.playout.now3.amagi.tv/playlist.m3u8"
+        "https://amg14891-amg14891c5-amgplt0020.playout.now3.amagi.tv/playlist.m3u8",
+        "https://www.dailymotion.com/cdn/live/video/x91c8ww.m3u8?sec=D9OwEfHs-e7O6pQ-qlnROg"
       ]
     },
     "languages": [
@@ -434,20 +448,6 @@
     "sources": {
       "streams": [
         "https://ftv247iovescdn1.fintech.tv/hls/main.m3u8"
-      ]
-    },
-    "languages": [
-      "eng"
-    ],
-    "country": "us",
-    "isGeoBlocked": false
-  },
-  {
-    "nanoid": "eNOYZvW4v10TNt",
-    "name": "Fox Business Network",
-    "sources": {
-      "streams": [
-        "https://tvsen6.aynaott.com/foxbusiness/index.m3u8"
       ]
     },
     "languages": [

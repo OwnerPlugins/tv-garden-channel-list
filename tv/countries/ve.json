@@ -4,6 +4,7 @@
     "name": "AbejalesTV",
     "sources": {
       "streams": [
+        "https://183.giatvcdn.com/giatv/giatv-AbejalesTV/AbejalesTV/playlist.m3u8",
         "https://streamtv.intervenhosting.net:3228/live/abejalestvlive.m3u8"
       ]
     },
@@ -19,6 +20,20 @@
     "sources": {
       "streams": [
         "https://stream.aguacatetv.com:3949/hybrid/play.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "ve",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "ciUS0lRhmTtePT",
+    "name": "Anzoategui TV",
+    "sources": {
+      "streams": [
+        "https://vcp2.myplaytv.com/anzoateguitv/anzoateguitv/playlist.m3u8"
       ]
     },
     "languages": [
@@ -90,6 +105,20 @@
     "sources": {
       "streams": [
         "https://master.myplaytv.com:2020/hls/canaldiplomatico/canaldiplomatico.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "ve",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "1GpRDoekUac7eR",
+    "name": "Canal I",
+    "sources": {
+      "streams": [
+        "https://streaming.canal-i.com/canal-i/live/master.m3u8"
       ]
     },
     "languages": [
@@ -281,6 +310,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "p3ijfZGcHMLnK0",
+    "name": "Mas Network Television",
+    "sources": {
+      "streams": [
+        "https://vs20.live.opencaster.com/masnetwork_695ba32a/index.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "ve",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "Qn8gdf7Wig6cbP",
     "name": "Mas Talk",
     "sources": {
@@ -337,6 +380,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "Yuvj1fXmQchncL",
+    "name": "Optiradio FM",
+    "sources": {
+      "streams": [
+        "https://cdn.kift.live/live/optiradiotv/index.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "ve",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "dJh7EB1lQFwOCd",
     "name": "Plous TV",
     "sources": {
@@ -346,6 +403,20 @@
     },
     "languages": [
       "eng",
+      "spa"
+    ],
+    "country": "ve",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Y5blHOrOCn0tLM",
+    "name": "Portuguesa Television",
+    "sources": {
+      "streams": [
+        "https://streamtv.intervenhosting.net:3789/live/portutvlive.m3u8"
+      ]
+    },
+    "languages": [
       "spa"
     ],
     "country": "ve",
@@ -399,6 +470,20 @@
     "sources": {
       "streams": [
         "https://cloud2.streaminglivehd.com:1936/siembratv/siembratv/playlist.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "ve",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "Hf8hQXiCJxWSk6",
+    "name": "Somos TV",
+    "sources": {
+      "streams": [
+        "https://vcp3.myplaytv.com/somostv/somostv/playlist.m3u8"
       ]
     },
     "languages": [
@@ -485,6 +570,20 @@
     "sources": {
       "streams": [
         "https://cloud.fastchannel.es/manifiest/hls/prog9/tvo.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "ve",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "rO6eV79GxNqt7n",
+    "name": "TRT",
+    "sources": {
+      "streams": [
+        "https://vcp12.myplaytv.com/trt/trt/playlist.m3u8"
       ]
     },
     "languages": [

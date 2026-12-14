@@ -322,11 +322,11 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "orfuIaNTEmG6BY",
-    "name": "Canal 3 Pinamar",
+    "nanoid": "HiSqdLo7Vz02nV",
+    "name": "Canal 3 Las Heras",
     "sources": {
       "streams": [
-        "https://intelincloud01.com.ar/hls/cn3/index.m3u8"
+        "https://stream.arcast.com.ar/canal3/canal3/playlist.m3u8"
       ]
     },
     "languages": [
@@ -438,7 +438,7 @@
     "name": "Canal 6 ERTV",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/uq03fXavQqI"
+        "https://www.youtube-nocookie.com/embed/hEk3nOwTB0M"
       ]
     },
     "languages": [
@@ -603,20 +603,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "Gu6k19yrwk0QaT",
-    "name": "Canal 13 San Juan",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/wlJfVfoqfaA"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "ar",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "1qHKipk7DPiuoD",
     "name": "Canal 20 Villa Maria",
     "sources": {
@@ -666,7 +652,7 @@
         "https://stream-gtlc.telecentro.net.ar/hls/canal26hls/main.m3u8"
       ],
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/dLekkWwTB7M"
+        "https://www.youtube-nocookie.com/embed/ZO7xPZC8Rac"
       ]
     },
     "languages": [
@@ -788,20 +774,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "K4DoGz5aRpSeyC",
-    "name": "Canal E",
-    "sources": {
-      "youtube": [
-        "https://www.youtube-nocookie.com/embed/Vc53jfp-SkE"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "ar",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "H9rpBJnqUmZoJB",
     "name": "Canal Orbe 21",
     "sources": {
@@ -900,20 +872,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "cgvTkLP9OSObzh",
-    "name": "Caras TV",
-    "sources": {
-      "streams": [
-        "https://unlimited1-us.dps.live/carastv/carastv.smil/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "ar",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "vUd9BZTcBgBOm3",
     "name": "Catamarca TV",
     "sources": {
@@ -998,6 +956,20 @@
     "isGeoBlocked": false
   },
   {
+    "nanoid": "4EvTOsIv6UsT6I",
+    "name": "CNM Noticias",
+    "sources": {
+      "streams": [
+        "https://vivo.solumedia.com:19360/moreno953/moreno953.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "ar",
+    "isGeoBlocked": false
+  },
+  {
     "nanoid": "2AGk1JCz9glYtB",
     "name": "Correa Radiovision",
     "sources": {
@@ -1030,8 +1002,21 @@
     "name": "Cosmos Tv",
     "sources": {
       "streams": [
-        "https://canaletaplus.com:3922/live/cosmoslive.m3u8",
-        "https://tv.mediacp.eu:19360/cosmos/cosmos.m3u8"
+        "https://canaletaplus.com:3922/live/cosmoslive.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "ar",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "VgCWRw9yOKndDY",
+    "name": "Cronica TV",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/hw4uHyct4vg"
       ]
     },
     "languages": [
@@ -1063,6 +1048,21 @@
       ]
     },
     "languages": [
+      "spa"
+    ],
+    "country": "ar",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "WyQIvG6nRolbpZ",
+    "name": "Disney Channel Latin America Panregional HD",
+    "sources": {
+      "streams": [
+        "https://cdnbarinas.tvzamora.com/disneychannel/index.m3u8"
+      ]
+    },
+    "languages": [
+      "por",
       "spa"
     ],
     "country": "ar",
@@ -1144,7 +1144,7 @@
     "name": "El Observador 107.9",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/93W71AQ_oUA"
+        "https://www.youtube-nocookie.com/embed/H5-1DJGkvw8"
       ]
     },
     "languages": [
@@ -1186,7 +1186,7 @@
     "name": "El Once TV",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/EsyuW2RbBgA"
+        "https://www.youtube-nocookie.com/embed/eBx_6EaVSWg"
       ]
     },
     "languages": [
@@ -1215,6 +1215,20 @@
     "sources": {
       "streams": [
         "https://cdnbarinas.tvzamora.com/eltrece/index.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "ar",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "rvSLmYJvnwZ691",
+    "name": "El Tres TV",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/OG5lb9BVTjo"
       ]
     },
     "languages": [
@@ -1568,7 +1582,8 @@
     "name": "Primired",
     "sources": {
       "streams": [
-        "https://cdn.40mediagroup.com/live/c7eds/Primired/SA_LIVE_hls_enc/master.m3u8"
+        "https://cdn.40mediagroup.com/live/c7eds/Primired/SA_LIVE_hls_enc/master.m3u8",
+        "https://cdn.kift.live/webtv/Primired/index.m3u8"
       ]
     },
     "languages": [
@@ -1732,20 +1747,6 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "tYDv8J7NY0ZCLo",
-    "name": "Sion TV",
-    "sources": {
-      "streams": [
-        "https://tv.streamcasthd.com:3536/live/siontvlive.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "ar",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "xizVh4f6gDU2kH",
     "name": "Solive TV",
     "sources": {
@@ -1788,25 +1789,11 @@
     "isGeoBlocked": false
   },
   {
-    "nanoid": "lwUs8vce39cW6q",
-    "name": "Tele Posadas",
-    "sources": {
-      "streams": [
-        "https://iptv.ixfo.com.ar:30443/live/TelePosadasTv/playlist.m3u8"
-      ]
-    },
-    "languages": [
-      "spa"
-    ],
-    "country": "ar",
-    "isGeoBlocked": false
-  },
-  {
     "nanoid": "Go5SKBRSJ9PYYw",
     "name": "Telediario Digital",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/6KHuWQSNdpA"
+        "https://www.youtube-nocookie.com/embed/lVi9NZQ1EPU"
       ]
     },
     "languages": [
@@ -1834,7 +1821,7 @@
     "name": "Telefe Rosario",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/DSPO6aEBlsg"
+        "https://www.youtube-nocookie.com/embed/hup0sP670tg"
       ]
     },
     "languages": [
@@ -1876,7 +1863,7 @@
     "name": "Televisión Pública",
     "sources": {
       "youtube": [
-        "https://www.youtube-nocookie.com/embed/R195BnQxupc"
+        "https://www.youtube-nocookie.com/embed/GmGxpDJCRDI"
       ]
     },
     "languages": [
@@ -2018,6 +2005,20 @@
     "sources": {
       "streams": [
         "https://cloud.tvomix.com/URBANMIX/index.m3u8"
+      ]
+    },
+    "languages": [
+      "spa"
+    ],
+    "country": "ar",
+    "isGeoBlocked": false
+  },
+  {
+    "nanoid": "njbWsA8ODBjdM0",
+    "name": "Urbana Play 104.3 FM",
+    "sources": {
+      "youtube": [
+        "https://www.youtube-nocookie.com/embed/wv0WzH7b1so"
       ]
     },
     "languages": [
